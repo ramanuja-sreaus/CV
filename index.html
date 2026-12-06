@@ -69,10 +69,20 @@
   .portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;border-radius:4px;display:block;background:var(--paper)}
   .portrait figcaption{display:flex;justify-content:space-between;margin-top:12px;color:var(--muted)}
 
-  .worked{padding:28px 0;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:40px;flex-wrap:wrap}
-  .worked .mono{color:var(--faint);white-space:nowrap}
-  .companies{display:flex;gap:44px;flex-wrap:wrap;align-items:center}
-  .companies span{font-family:var(--serif);font-size:24px;color:var(--muted);letter-spacing:-.01em}
+  .worked{padding:26px 0;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:40px}
+  .worked .mono{color:var(--faint);white-space:nowrap;flex:none}
+  .marquee{flex:1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+  .track{list-style:none;margin:0;padding:0;display:flex;width:max-content;animation:marquee 32s linear infinite}
+  .marquee:hover .track{animation-play-state:paused}
+  .track li{display:flex;align-items:center;gap:10px;padding:0 40px;white-space:nowrap;position:relative}
+  .track li::after{content:"";position:absolute;right:-3px;top:50%;width:6px;height:6px;border-radius:50%;background:var(--accent);opacity:.5}
+  .track b{font-family:var(--serif);font-weight:400;font-size:28px;color:var(--ink);letter-spacing:-.01em;line-height:1.2}
+  .track small{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
+  .track .logo-img{height:26px;width:auto;align-self:center;display:block}
+  .track .logo-img.tall{height:44px}
+  [data-theme="dark"] .track .logo-img{filter:brightness(0) invert(1);opacity:.9}
+  .track li:has(.logo-img){align-items:center}
+  @keyframes marquee{to{transform:translateX(-50%)}}
 
   section{padding:120px 0 0}
   .sec-label{display:grid;grid-template-columns:200px 1fr;gap:32px;margin-bottom:56px;align-items:baseline}
@@ -188,7 +198,7 @@
   .ach-list li b{color:var(--ink);font-weight:500}
   .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
   .reveal.in{opacity:1;transform:none}
-  @media (prefers-reduced-motion:reduce){.cover-img{animation:none;transform:none}.reveal{opacity:1;transform:none;transition:none}.status::before{animation:none}html{scroll-behavior:auto}}
+  @media (prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto}.track li[aria-hidden]{display:none}.cover-img{animation:none;transform:none}.reveal{opacity:1;transform:none;transition:none}.status::before{animation:none}html{scroll-behavior:auto}}
 
   @media (max-width:1000px){
     .hero-grid{grid-template-columns:1fr 240px;gap:40px}
@@ -214,7 +224,7 @@
     .hero-grid{grid-template-columns:1fr;gap:36px;margin-top:32px}
     .portrait{max-width:220px;order:-1}
     .worked{gap:14px}
-    .companies{gap:8px 22px}.companies span{font-size:19px}
+    .worked{flex-direction:column;align-items:flex-start}.marquee{width:100%}.track b{font-size:22px}.track .logo-img{height:21px}.track .logo-img.tall{height:36px}.track li{padding:0 20px}
     section{padding-top:88px}
     .sec-label{margin-bottom:36px}
     .numbers{grid-template-columns:1fr 1fr}
@@ -291,8 +301,8 @@
 
     <div class="worked">
       <span class="mono">Experience at</span>
-      <div class="companies">
-        <span>Monta</span><span>Plugsurfing</span><span>Digital Charging Solutions</span><span>Paua</span><span>Zalando</span>
+      <div class="marquee" aria-label="Companies: Monta, Plugsurfing, Digital Charging Solutions, Paua, Zalando">
+        <ul class="track"><li><img class="logo-img" src="logo-monta.png" alt="Monta" width="310" height="59"></li><li><img class="logo-img" src="logo-plugsurfing.png" alt="Plugsurfing" width="172" height="24"></li><li><img class="logo-img tall" src="logo-dcs.png" alt="Digital Charging Solutions" width="376" height="172"></li><li><img class="logo-img" src="logo-paua.png" alt="Paua" width="388" height="72"></li><li><img class="logo-img" src="logo-zalando.png" alt="Zalando" width="491" height="94"></li><li aria-hidden="true"><img class="logo-img" src="logo-monta.png" alt="Monta" width="310" height="59"></li><li aria-hidden="true"><img class="logo-img" src="logo-plugsurfing.png" alt="Plugsurfing" width="172" height="24"></li><li aria-hidden="true"><img class="logo-img tall" src="logo-dcs.png" alt="Digital Charging Solutions" width="376" height="172"></li><li aria-hidden="true"><img class="logo-img" src="logo-paua.png" alt="Paua" width="388" height="72"></li><li aria-hidden="true"><img class="logo-img" src="logo-zalando.png" alt="Zalando" width="491" height="94"></li></ul>
       </div>
     </div>
 
