@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" fill="none" stroke="#0b7a4f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 270h620"/>
+<path d="M10 284c20-8 40-8 60 0s40 8 60 0 40-8 60 0" opacity=".6"/>
+<!-- TV tower -->
+<path d="M120 270l8-140h8l8 140"/><circle cx="132" cy="112" r="20"/><path d="M112 112h40"/><path d="M128 92V60h8v32"/><path d="M132 60V18"/><path d="M126 150h12" />
+<!-- Brandenburg gate -->
+<path d="M210 270V170h190v100"/><path d="M200 170h210M204 160h202l-8-16H212z"/>
+<path d="M226 270v-90M254 270v-90M282 270v-90M328 270v-90M356 270v-90M384 270v-90"/>
+<path d="M286 144v-14h38v14"/><path d="M292 130l6-16 8 6 6-10 6 20"/><path d="M296 114c4-6 10-8 18-4"/>
+<!-- Reichstag -->
+<path d="M440 270V180h170v90"/><path d="M432 180h186M440 180l10-14h150l10 14"/>
+<path d="M440 270V160h24v20M586 180v-20h24v110"/>
+<path d="M490 166c0-36 70-36 70 0"/><path d="M498 166c4-24 50-24 54 0M525 132v34" opacity=".6"/>
+<path d="M470 270v-60M494 270v-60M518 270v-60M542 270v-60M566 270v-60" opacity=".6"/>
+<path d="M460 206h130"/>
+</svg>
