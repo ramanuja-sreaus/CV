@@ -8,7 +8,7 @@ Live site: https://ramanuja-sreaus.github.io/CV/
 
 - `index.html`: the whole site (HTML, CSS and a little JavaScript in one file)
 - `cover.jpg`, `ramanuja.jpg`: cover and profile photos
-- `bg/`: faint EV-themed line illustrations used behind section headings
+- `bg/`: faint line illustrations (EV themes, plus Chennai and Berlin skylines on the education cards)
 - `og-image.jpg`: link-preview image for LinkedIn, WhatsApp and similar
 - `favicon.ico`, `icon-512.png`, `apple-touch-icon.png`: site icons
 

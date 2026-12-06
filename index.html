@@ -279,6 +279,13 @@
   .pcard.feature h3{font-size:1.9rem}
   .pcard p{color:var(--muted);margin:0 0 18px;font-size:15px}
   .pcard .kind{margin-top:auto;align-self:flex-start}
+  .edu-sky{position:relative;overflow:hidden;isolation:isolate}
+  .edu-sky::after{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:0;height:46%;background:var(--sky) center bottom/100% auto no-repeat;opacity:.16;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,transparent,#000 45%);mask-image:linear-gradient(180deg,transparent,#000 45%)}
+  [data-theme="dark"] .edu-sky::after{opacity:.22;filter:brightness(2.2)}
+  .edu-sky .courses li{background:var(--paper)}
+  .edu .edu-city{color:var(--accent)}
+  .edu-city{display:inline-flex;align-items:center;gap:6px;margin-top:10px;color:var(--accent)}
+  .edu-city svg{width:14px;height:14px}
   .ic{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--accent);flex:none}
   .ic svg{width:22px;height:22px}
   .ic.sm{width:28px;height:28px;border-radius:8px}
@@ -708,19 +715,21 @@
         <h2>Engineering roots, <em>sustainable mobility focus.</em></h2>
       </div>
       <div class="edu-grid reveal">
-        <div class="edu">
+        <div class="edu edu-sky" style="--sky:url(bg/berlin.svg)">
           <span class="ic"><svg><use href="#i-cap"/></svg></span>
           <span class="mono">2020 – 2023</span>
           <h3>M.E. Sustainable Technology Management, Mobility &amp; Automotive Industry</h3>
           <p>SRH Berlin University of Applied Sciences</p>
+          <span class="edu-city mono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s7-6.1 7-11.5a7 7 0 1 0-14 0c0 5.4 7 11.5 7 11.5z"/><circle cx="12" cy="10" r="2.6"/></svg>Berlin, Germany</span>
           <ul class="courses"><li>Battery electric vehicles &amp; charging infrastructure</li><li>Product lifecycle management incl. CRM &amp; SCM</li><li>Future mobility concepts</li><li>New mobility &amp; automotive technologies</li></ul>
           <div class="grade"><span>GPA</span><b>1.9</b></div>
         </div>
-        <div class="edu">
+        <div class="edu edu-sky" style="--sky:url(bg/chennai.svg)">
           <span class="ic"><svg><use href="#i-cap"/></svg></span>
           <span class="mono">2015 – 2019</span>
           <h3>B.Tech. Mechanical Engineering</h3>
-          <p>Vel Tech Rangarajan Dr. Sagunthala R&amp;D Institute of Science and Technology, Chennai</p>
+          <p>Vel Tech Rangarajan Dr. Sagunthala R&amp;D Institute of Science and Technology</p>
+          <span class="edu-city mono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s7-6.1 7-11.5a7 7 0 1 0-14 0c0 5.4 7 11.5 7 11.5z"/><circle cx="12" cy="10" r="2.6"/></svg>Chennai, India</span>
           <ul class="courses"><li>Project management</li><li>Industrial engineering</li></ul>
           <div class="grade"><span>CGPA</span><b>7.41</b></div>
         </div>
