@@ -290,7 +290,8 @@
   .lang-card.edu-sky::after{left:auto;bottom:auto;top:14px;right:10px;width:62%;height:auto;aspect-ratio:640/300;background-size:contain;background-position:right top;opacity:.2;-webkit-mask-image:none;mask-image:none}
   [data-theme="dark"] .lang-card.edu-sky::after{opacity:.26}
   .edu-sky{position:relative;overflow:hidden;isolation:isolate}
-  .edu-sky::after{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:0;height:46%;background:var(--sky) center bottom/100% auto no-repeat;opacity:.16;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,transparent,#000 45%);mask-image:linear-gradient(180deg,transparent,#000 45%)}
+  .edu-sky:not(.lang-card){padding-bottom:150px}
+  .edu-sky::after{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:0;height:140px;background:var(--sky) center bottom/100% auto no-repeat;opacity:.16;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,transparent,#000 30%);mask-image:linear-gradient(180deg,transparent,#000 30%)}
   [data-theme="dark"] .edu-sky::after{opacity:.22;filter:brightness(2.2)}
   .edu-sky .courses li{background:var(--paper)}
   .edu .edu-city{color:var(--accent)}
@@ -747,8 +748,8 @@
           <span class="ic"><svg><use href="#i-globe"/></svg></span>
           <span class="mono">Languages</span>
           <div style="margin-top:8px">
-            <div class="lang"><div><b>English</b></div><div class="lvl"><span>Bilingual</span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div></div>
             <div class="lang"><div><b>Tamil</b><small class="native" lang="ta">தமிழ்</small></div><div class="lvl"><span>Native</span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div></div>
+            <div class="lang"><div><b>English</b></div><div class="lvl"><span>Bilingual</span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div></div>
             <div class="lang"><div><b>German</b><small class="native" lang="de">Deutsch</small></div><div class="lvl"><span>A2, improving</span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></div></div>
             <div class="lang"><div><b>Sanskrit</b><small class="native" lang="sa">संस्कृतम्</small></div><div class="lvl"><span>Intermediate</span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div></div>
             <div class="lang"><div><b>Kannada</b><small class="native" lang="kn">ಕನ್ನಡ</small></div><div class="lvl"><span>Basic</span><span class="pips" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></div></div>
