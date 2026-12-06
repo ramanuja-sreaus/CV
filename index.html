@@ -59,7 +59,7 @@
   .icon-btn svg{width:17px;height:17px}
   .sun{display:none}[data-theme="dark"] .sun{display:block}[data-theme="dark"] .moon{display:none}
 
-  .cover{position:relative;margin-top:24px;height:clamp(240px,38vw,460px);border-radius:8px;overflow:hidden;background:#1d2a22}
+  .cover{position:relative;margin-top:24px;height:clamp(170px,24vw,300px);border-radius:8px;overflow:hidden;background:#1d2a22}
   .cover-img{position:absolute;inset:0;background:url("cover.jpg") center 62%/cover no-repeat;transform:scale(1.06);animation:coverIn 1.6s cubic-bezier(.2,.7,.2,1) forwards}
   .cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,10,.05) 40%,rgba(8,12,10,.62))}
   @keyframes coverIn{to{transform:scale(1)}}
@@ -242,20 +242,38 @@
   .edu .ic{margin-bottom:16px}
   .edu .ic + .mono{display:block}
   .art{position:relative;isolation:isolate}
-  .art::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:40px;right:-40px;width:min(560px,48vw);aspect-ratio:640/420;background:center/contain no-repeat;opacity:.1;-webkit-mask-image:linear-gradient(180deg,#000 45%,transparent 92%);mask-image:linear-gradient(180deg,#000 45%,transparent 92%)}
-  [data-theme="dark"] .art::before{opacity:.12;filter:brightness(2.2) saturate(.9)}
+  .art::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:40px;right:-40px;width:min(560px,48vw);aspect-ratio:640/420;background:center/contain no-repeat;opacity:.17;-webkit-mask-image:linear-gradient(180deg,#000 45%,transparent 92%);mask-image:linear-gradient(180deg,#000 45%,transparent 92%)}
+  [data-theme="dark"] .art::before,[data-theme="dark"] .art::after{opacity:.17;filter:brightness(2.2) saturate(.9)}
+  .art::after{content:"";position:absolute;z-index:-1;pointer-events:none;top:30px;left:-100px;width:min(400px,32vw);aspect-ratio:640/420;background:center/contain no-repeat;opacity:.14;transform:scaleX(-1);-webkit-mask-image:linear-gradient(90deg,#000 35%,transparent 95%);mask-image:linear-gradient(90deg,#000 35%,transparent 95%)}
+  .art-dashboard::after{background-image:url("bg/map.svg")}
+  .art-network::after{background-image:url("bg/charger.svg")}
+  .art-charger::after{background-image:url("bg/network.svg")}
+  .art-map::after{background-image:url("bg/dashboard.svg")}
+  .art-contact::after{display:none}
   .art-dashboard::before{background-image:url("bg/dashboard.svg")}
   .art-network::before{background-image:url("bg/network.svg");top:20px}
   .art-charger::before{background-image:url("bg/charger.svg");top:30px}
   .art-map::before{background-image:url("bg/map.svg");top:10px}
-  .art-contact::before{background-image:url("bg/charger.svg");top:auto;bottom:40px;right:50%;transform:translateX(50%);width:min(720px,80vw);opacity:.07;-webkit-mask-image:none;mask-image:none}
-  [data-theme="dark"] .art-contact::before{opacity:.1}
+  .art-contact::before{background-image:url("bg/charger.svg");top:auto;bottom:40px;right:50%;transform:translateX(50%);width:min(720px,80vw);opacity:.12;-webkit-mask-image:none;mask-image:none}
+  [data-theme="dark"] .art-contact::before{opacity:.14}
+  .profile{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:start;margin-top:-84px;padding:0 28px;position:relative;z-index:2}
+  .avatar{width:176px;height:176px;object-fit:cover;object-position:center 25%;border-radius:22px;border:6px solid var(--bg);background:var(--paper);box-shadow:0 10px 30px rgba(0,0,0,.12)}
+  .who{padding-top:104px}
+  .name{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,4.2vw,3.4rem);line-height:1;letter-spacing:-.02em;margin:0 0 10px}
+  .title{margin:0 0 8px;font-size:1.05rem;font-weight:500;color:var(--accent)}
+  .profile .city{margin:0;display:inline-flex;align-items:center;gap:8px;color:var(--muted)}
+  .profile .hero-cta{padding-top:120px}
+  .hero{padding:56px 0 72px;border-bottom:1px solid var(--line)}
+  .headline{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,5.4vw,4.6rem);line-height:1.02;letter-spacing:-.025em;margin:0 0 28px;max-width:1000px}
+  .headline em{color:var(--accent)}
+  .hero .hero-intro{max-width:760px;margin:0}
   .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
   .reveal.in{opacity:1;transform:none}
   @media (prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto}.track li[aria-hidden]{display:none}.cover-img{animation:none;transform:none}.reveal{opacity:1;transform:none;transition:none}.status::before{animation:none}html{scroll-behavior:auto}}
 
   @media (max-width:1000px){
     .hero-grid{grid-template-columns:1fr 240px;gap:40px}
+    .profile{grid-template-columns:auto 1fr}.profile .hero-cta{grid-column:1/-1;padding:0}
     .sec-label{grid-template-columns:1fr;gap:14px}
     .case.feature{grid-template-columns:1fr;gap:32px}
     .caps{grid-template-columns:1fr}
@@ -276,6 +294,10 @@
     .hero{padding:36px 0 48px}
     .hero-intro,.case p,.proj p,.cap p,dd,.edu p,.earlier-list span:last-child,.role li,.ach-list li{text-align:left;hyphens:manual}
     .cover{margin-top:12px;border-radius:6px}
+    .profile{grid-template-columns:1fr;gap:16px;margin-top:-56px;padding:0 4px}
+    .avatar{width:112px;height:112px;border-radius:16px;border-width:5px}
+    .profile .hero-cta{padding:4px 0 0}.who{padding-top:0}
+    .hero{padding:36px 0 48px}
     .cover-bar{padding:14px 16px}.cover-bar span:last-child{display:none}
     .hero-top{margin-bottom:28px;flex-direction:column;align-items:flex-start;gap:8px}
     .hero-grid{grid-template-columns:1fr;gap:36px;margin-top:32px}
@@ -309,7 +331,8 @@
     .panel{padding:26px}
     .cert-grid{grid-template-columns:1fr}
     .contact{padding:100px 0 56px}
-    .art::before{width:92vw;right:-20px;top:0;opacity:.07}
+    .art::before{width:92vw;right:-20px;top:0;opacity:.1}
+    .art::after{display:none}
   }
 </style>
 </head>
@@ -340,28 +363,23 @@
   <div class="wrap">
     <div class="cover" role="img" aria-label="Electric car charging at a station in a sunlit forest">
       <div class="cover-img"></div>
-      <div class="cover-bar mono">
-        <span class="status">Berlin, Germany</span>
-        <span>EV Charging · Roaming · Platform Operations</span>
+    </div>
+    <div class="profile">
+      <img class="avatar" src="ramanuja.jpg" alt="Portrait of Ramanuja Sreaus R S" width="200" height="200">
+      <div class="who">
+        <h1 class="name">Ramanuja Sreaus&nbsp;R&nbsp;S</h1>
+        <p class="title">EV Charging Roaming &amp; Platform Operations</p>
+        <p class="city mono" title="Brandenburg Gate, Berlin"><svg class="landmark" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4.5h6M14 4.5l.6-2.2h2.8l.6 2.2"/><path d="M3 9.5l2-5h22l2 5z"/><path d="M2.5 9.5h27M3.5 11.5h25"/><path d="M5 11.5v9M8.8 11.5v9M12.6 11.5v9M19.4 11.5v9M23.2 11.5v9M27 11.5v9"/><path d="M1.5 21h29"/></svg>Berlin, Germany</p>
+      </div>
+      <div class="hero-cta">
+        <a class="pill solid" href="#work">See selected work ↓</a>
+        <a class="pill" href="https://www.linkedin.com/in/ramanuja-sreaus-r-s/" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
     </div>
     <div class="hero">
-      <h1 class="reveal"><span class="h1-name">Ramanuja Sreaus&nbsp;R&nbsp;S.</span> I keep <em>EV&nbsp;roaming</em> reliable, accurate and&nbsp;billable.</h1>
-      <div class="hero-grid">
-        <div class="reveal">
-          <p class="hero-intro">Four years in EV charging operations. I onboard <strong>CPOs and eMSPs</strong>, run <strong>OCPI, OCPP and OICP</strong> integrations and migrations, and keep tariffs, POI data and invoices correct. I trace problems to their root cause with Grafana and Claude, fix them with engineering and partners, and build AI agents that take the manual work out.</p>
-          <div class="hero-cta">
-            <a class="pill solid" href="#work">See selected work ↓</a>
-            <a class="pill" href="https://www.linkedin.com/in/ramanuja-sreaus-r-s/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          </div>
-        </div>
-        <figure class="portrait reveal" style="margin:0">
-          <img src="ramanuja.jpg" alt="Portrait of Ramanuja Sreaus R S">
-          <figcaption class="mono"><span>Ramanuja Sreaus R&nbsp;S</span><span class="city" title="Brandenburg Gate, Berlin"><svg class="landmark" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4.5h6M14 4.5l.6-2.2h2.8l.6 2.2"/><path d="M3 9.5l2-5h22l2 5z"/><path d="M2.5 9.5h27M3.5 11.5h25"/><path d="M5 11.5v9M8.8 11.5v9M12.6 11.5v9M19.4 11.5v9M23.2 11.5v9M27 11.5v9"/><path d="M1.5 21h29"/></svg>Berlin</span></figcaption>
-        </figure>
-      </div>
+      <p class="headline reveal">I keep <em>EV&nbsp;roaming</em> reliable, accurate and&nbsp;billable.</p>
+      <p class="hero-intro reveal">Four years in EV charging operations. I onboard <strong>CPOs and eMSPs</strong>, run <strong>OCPI, OCPP and OICP</strong> integrations and migrations, and keep tariffs, POI data and invoices correct. I trace problems to their root cause with Grafana and Claude, fix them with engineering and partners, and build AI agents that take the manual work out.</p>
     </div>
-
     <div class="worked">
       <span class="mono">Experience at</span>
       <div class="marquee" tabindex="0" aria-label="Companies: Zalando, Paua, Digital Charging Solutions, Plugsurfing, Monta">
