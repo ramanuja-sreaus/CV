@@ -183,6 +183,12 @@
   .courses{margin:18px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
   .courses li{font-size:12.5px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;color:var(--muted)}
   .edu .grade{border-top:1px solid var(--line);margin-top:22px}
+  .cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:start}
+  .cert-head{display:flex;justify-content:space-between;color:var(--accent)}
+  .cert-head .mono:last-child{color:var(--faint)}
+  .ach-panel{margin-top:24px}
+  .ach-panel .ach-list{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
+  .ach-panel .ach-list li:nth-last-child(2){border:0}
   .creds{display:grid;grid-template-columns:1.2fr 1fr;gap:24px}
   .panel{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:36px}
   .panel>.mono{color:var(--accent)}
@@ -213,6 +219,7 @@
     .edu-grid{grid-template-columns:1fr 1fr}
     .web{grid-template-columns:1fr 1fr 1fr}.web>.mono{grid-column:1/-1;padding:0}
     .creds{grid-template-columns:1fr}
+    .cert-grid{grid-template-columns:1fr 1fr}.ach-panel .ach-list{grid-template-columns:1fr}.ach-panel .ach-list li:nth-last-child(2){border-bottom:1px solid var(--line)}
   }
   @media (max-width:720px){
     .wrap{padding:0 20px}
@@ -247,6 +254,7 @@
     .proj:nth-child(odd){border-right:0}
     .web{grid-template-columns:1fr}
     .panel{padding:26px}
+    .cert-grid{grid-template-columns:1fr}
     .contact{padding:100px 0 56px}
   }
 </style>
@@ -578,24 +586,23 @@
     <section id="credentials">
       <div class="sec-label reveal">
         <span class="mono">07 / Credentials</span>
-        <h2>Certifications <em>&amp; achievements.</em></h2>
+        <h2>20 certifications <em>&amp; other achievements.</em></h2>
       </div>
-      <div class="creds reveal">
+      <div class="cert-grid reveal">
         <div class="panel">
-          <span class="mono">Certifications</span>
-          <ol class="cert-list">
-            <li><div>Professional Scrum Master (PSM I)<small>Agile, 2022</small></div></li>
-            <li><div>The Complete SQL Bootcamp<small>Zero to Hero, 2022</small></div></li>
-            <li><div>API and Web Service Introduction</div></li>
-            <li><div>Lean Six Sigma Yellow Belt</div></li>
-            <li><div>Siemens Mechatronic Systems Certification Program<small>Levels 1 and 2</small></div></li>
-            <li><div>Master Diploma in Product Design and Analysis</div></li>
-            <li><div>Lean Manufacturing</div></li>
-            <li><div>Smart Manufacturing</div></li>
-            <li><div>Introduction to Micromachining</div></li>
-          </ol>
+          <div class="cert-head"><span class="mono">AI, data &amp; digital</span><span class="mono">8</span></div>
+          <ol class="cert-list"><li><div>The Complete Claude Code &amp; Claude Cowork Masterclass<small>Udemy · Jun 2026</small></div></li><li><div>Foundations of Prompt Engineering<small>Amazon Web Services · Mar 2025</small></div></li><li><div>Building a Generative AI-Ready Organization<small>Amazon Web Services · Dec 2024</small></div></li><li><div>Planning a Generative AI Project<small>Amazon Web Services · Dec 2024</small></div></li><li><div>Introduction to Generative AI: Art of the Possible<small>Amazon Web Services · Dec 2024</small></div></li><li><div>Salesforce Essential Training<small>LinkedIn Learning · Jul 2024</small></div></li><li><div>API and Web Service Introduction<small>Udemy · Nov 2022</small></div></li><li><div>The Complete SQL Bootcamp 2022: Go from Zero to Hero<small>Udemy · Jun 2022</small></div></li></ol>
         </div>
         <div class="panel">
+          <div class="cert-head"><span class="mono">Operations, quality &amp; compliance</span><span class="mono">5</span></div>
+          <ol class="cert-list"><li><div>General Data Protection Regulation (GDPR) Training<small>Monta · Apr 2026</small></div></li><li><div>Accredited Lean Six Sigma Green Belt<small>Udemy · Jul 2023</small></div></li><li><div>Operations Management A-Z: Business Processes and Systems<small>Udemy · Apr 2023</small></div></li><li><div>Scrum Master PSM 1: Scrum Master Certification, Agile 2022<small>Udemy · Dec 2022</small></div></li><li><div>Lean Six Sigma Yellow Belt Certification<small>Udemy · May 2022</small></div></li></ol>
+        </div>
+        <div class="panel">
+          <div class="cert-head"><span class="mono">Engineering &amp; manufacturing</span><span class="mono">7</span></div>
+          <ol class="cert-list"><li><div>Siemens Mechatronic Systems Certification Program, Level 2<small>Siemens · Aug 2021</small></div></li><li><div>Siemens Mechatronic Systems Certification Program, Level 1<small>Siemens · Jul 2021</small></div></li><li><div>Master Diploma in Product Design and Analysis<small>CADD Centre Training Services · Jul 2018</small></div></li><li><div>Lean Manufacturing<small>Vel Tech University</small></div></li><li><div>Smart Manufacturing</div></li><li><div>Introduction to Micromachining<small>Indian Institute of Technology Madras</small></div></li><li><div>Air Brake System<small>WABCO</small></div></li></ol>
+        </div>
+      </div>
+      <div class="panel ach-panel reveal">
           <span class="mono">Other achievements</span>
           <ul class="ach-list">
             <li>Won a <b>€23K dispute</b> by using the OCPI documentation to show the counterparty had not implemented the standard correctly.</li>
@@ -605,7 +612,6 @@
             <li>Reduced the partner rejection rate during article onboarding by <b>55%</b> at Zalando.</li>
             <li>Implemented <b>5S</b> on the shop floor and increased productivity by <b>2.3%</b>.</li>
           </ul>
-        </div>
       </div>
     </section>
 
