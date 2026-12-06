@@ -241,6 +241,15 @@
   .cap .ic{margin-bottom:2px}
   .edu .ic{margin-bottom:16px}
   .edu .ic + .mono{display:block}
+  .art{position:relative;isolation:isolate}
+  .art::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:40px;right:-40px;width:min(560px,48vw);aspect-ratio:640/420;background:center/contain no-repeat;opacity:.1;-webkit-mask-image:linear-gradient(180deg,#000 45%,transparent 92%);mask-image:linear-gradient(180deg,#000 45%,transparent 92%)}
+  [data-theme="dark"] .art::before{opacity:.12;filter:brightness(2.2) saturate(.9)}
+  .art-dashboard::before{background-image:url("bg/dashboard.svg")}
+  .art-network::before{background-image:url("bg/network.svg");top:20px}
+  .art-charger::before{background-image:url("bg/charger.svg");top:30px}
+  .art-map::before{background-image:url("bg/map.svg");top:10px}
+  .art-contact::before{background-image:url("bg/charger.svg");top:auto;bottom:40px;right:50%;transform:translateX(50%);width:min(720px,80vw);opacity:.07;-webkit-mask-image:none;mask-image:none}
+  [data-theme="dark"] .art-contact::before{opacity:.1}
   .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
   .reveal.in{opacity:1;transform:none}
   @media (prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto}.track li[aria-hidden]{display:none}.cover-img{animation:none;transform:none}.reveal{opacity:1;transform:none;transition:none}.status::before{animation:none}html{scroll-behavior:auto}}
@@ -300,6 +309,7 @@
     .panel{padding:26px}
     .cert-grid{grid-template-columns:1fr}
     .contact{padding:100px 0 56px}
+    .art::before{width:92vw;right:-20px;top:0;opacity:.07}
   }
 </style>
 </head>
@@ -359,7 +369,7 @@
       </div>
     </div>
 
-    <section id="impact">
+    <section id="impact" class="art art-dashboard">
       <div class="sec-label reveal">
         <span class="mono">01 / Impact</span>
         <h2>Results from four years <em>on live charging networks.</em></h2>
@@ -374,7 +384,7 @@
       </div>
     </section>
 
-    <section id="work">
+    <section id="work" class="art art-network">
       <div class="sec-label reveal">
         <span class="mono">02 / Selected work</span>
         <h2>Case studies <em>in roaming, data quality and automation.</em></h2>
@@ -503,7 +513,7 @@
       </details>
     </section>
 
-    <section id="services">
+    <section id="services" class="art art-charger">
       <div class="sec-label reveal">
         <span class="mono">04 / Expertise</span>
         <h2>What I bring <em>to an EV charging team.</em></h2>
@@ -534,7 +544,7 @@
       </div>
     </section>
 
-    <section id="experience">
+    <section id="experience" class="art art-map">
       <div class="sec-label reveal">
         <span class="mono">05 / Experience</span>
         <h2>Career <em>so far.</em></h2>
@@ -654,7 +664,7 @@
       </div>
     </section>
 
-    <div class="contact" id="contact">
+    <div class="contact art art-contact" id="contact">
       <span class="mono reveal">08 / Contact</span>
       <h2 class="reveal">Let's work on <em>EV charging</em> together.</h2>
       <a class="mail reveal" href="mailto:sreaus006@gmail.com">sreaus006@gmail.com</a>

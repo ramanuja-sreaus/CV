@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none" stroke="#0b7a4f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="1" opacity=".45"><path d="M0 70h640M0 140h640M0 210h640M0 280h640M0 350h640M80 0v420M160 0v420M240 0v420M320 0v420M400 0v420M480 0v420M560 0v420"/></g>
+<path d="M-10 300C90 260 140 320 230 270S380 140 470 170 600 120 650 90" stroke-width="5" opacity=".7"/>
+<path d="M120 -10C150 90 110 160 180 230S260 360 240 430" stroke-width="3.5" opacity=".6"/>
+<path d="M380 -10c-10 80 40 140 20 210s20 140 90 230" stroke-width="3.5" opacity=".6"/>
+<g>
+<path d="M230 250c0-14 11-24 24-24s24 10 24 24c0 18-24 36-24 36s-24-18-24-36z"/><path d="M257 236l-7 10h6l-4 9 10-12h-6l4-7z"/>
+<path d="M446 150c0-14 11-24 24-24s24 10 24 24c0 18-24 36-24 36s-24-18-24-36z"/><path d="M473 136l-7 10h6l-4 9 10-12h-6l4-7z"/>
+<path d="M150 190c0-11 9-19 19-19s19 8 19 19c0 14-19 29-19 29s-19-15-19-29z"/><circle cx="169" cy="190" r="5"/>
+<path d="M380 300c0-11 9-19 19-19s19 8 19 19c0 14-19 29-19 29s-19-15-19-29z"/><circle cx="399" cy="300" r="5"/>
+<path d="M560 80c0-11 9-19 19-19s19 8 19 19c0 14-19 29-19 29s-19-15-19-29z"/><circle cx="579" cy="80" r="5"/>
+</g>
+</svg>
