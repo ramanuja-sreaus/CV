@@ -1,187 +1,639 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Ramanuja's Personal Site</title>
-<link rel="stylesheet" href="CSS/style.css">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ramanuja Sreaus R S | EV Charging Roaming &amp; Platform Operations</title>
+<meta name="description" content="Portfolio of Ramanuja Sreaus R S, EV charging roaming and platform operations professional in Berlin. OCPI, OCPP, OICP, CPO/eMSP onboarding, tariffs, POI data and invoice reconciliation.">
+<meta property="og:title" content="Ramanuja Sreaus R S | EV Charging Roaming & Platform Operations">
+<meta property="og:description" content="4 years in EV charging roaming: 20+ CPOs & eMSPs onboarded, 15+ migrations led, €23K recovered in an OCPI dispute.">
+<meta property="og:image" content="https://ramanuja-sreaus.github.io/CV/ramanuja.jpg">
 <link rel="icon" href="favicon.ico">
-  </head>
-  <body style="background-color: #DEF5E5;">
-    <table cellspacing="20">
-      <tr>
-        <td><img src="ramanuja.jpg" alt="Ramanuja Sreaus profile picture" height="350px"/></td>
-        <td><h1>Ramanuja Sreaus R S, B.Tech (Mechanical Engg)</h1>
-        <br>
-        <p><em>Operations Intern at Paua Tech</em></p>
-        <p>Dedicated Intern with experience in achieving tangible results and cross-team collaboration. Proactive and excited to partner with like-minded individuals to achieve goals. Eager to learn, grow and excel in your company.</p>
-      <p>Contact details:</p>
-      <p>Email: sreaus006@gmail.com</p>
-      <p>LinkedIn:<a href="https://www.linkedin.com/in/ramanuja-sreaus-r-s/">Click here</a></p>
-    <form class="" action="mailto:sreaus006@gmail.com" method="post" enctype="text/plain">
-      <label>Your Name:</label>
-      <input type="text" name="Your name" value="">
-      <br>
-      <label>Your Email:</label>
-      <input type="email" name="Your email" value="">
-      <br>
-      <label>Your Message:</label><br>
-      <textarea name="Your message" rows="2" cols="80"></textarea>
-      <input type="Submit" name="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>
+  try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark')}catch(e){}
+</script>
+<style>
+  :root{
+    --bg:#f4f3ef; --paper:#fbfaf7; --ink:#111413; --muted:#646b67; --faint:#9aa09c;
+    --line:#dedcd5; --accent:#0b7a4f; --volt:#2ee59d; --soft:rgba(11,122,79,.08);
+    --serif:"Instrument Serif",Georgia,serif; --sans:Inter,system-ui,-apple-system,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+  }
+  [data-theme="dark"]{
+    --bg:#0d0f0e; --paper:#141716; --ink:#ecefec; --muted:#9ba49f; --faint:#5f6763;
+    --line:#252a28; --accent:#2ee59d; --soft:rgba(46,229,157,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:72px}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+  .mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
 
-    </form>
+  .nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid transparent;transition:border-color .3s}
+  .nav.scrolled{border-color:var(--line)}
+  .nav .wrap{height:68px;display:flex;align-items:center;justify-content:space-between}
+  .logo{font-family:var(--serif);font-size:26px;line-height:1;letter-spacing:-.01em}
+  .logo i{color:var(--accent);font-style:normal}
+  .nav-links{display:flex;gap:34px;align-items:center}
+  .nav-links a{font-size:14px;color:var(--muted);transition:color .2s}
+  .nav-links a:hover{color:var(--ink)}
+  .nav-right{display:flex;gap:10px;align-items:center}
+  .pill{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 18px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:500;transition:all .2s;background:transparent;color:var(--ink);cursor:pointer;font-family:var(--sans)}
+  .pill:hover{border-color:var(--ink)}
+  .pill.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .pill.solid:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+  .icon-btn{width:40px;padding:0;justify-content:center}
+  .icon-btn svg{width:17px;height:17px}
+  .sun{display:none}[data-theme="dark"] .sun{display:block}[data-theme="dark"] .moon{display:none}
 
-    </td>
-      </tr>
-    </table>
-<hr>
-<h3>Work Experiences</h3>
-<h4>EV Charging Intern - Operations Intern</h4>
-<h5>Pauatech, Berlin (09/2022- Present)</h5>
-<ul>
-  <li>Onboarding new business fleets</li>
-  <li>Home charging reimbursement</li>
-  <li>New product development</li>
-  <hr class="hrp">
-</ul>
-<h4>Partner Success Management Intern - Operations</h4>
-<h5>Zalando SE, Berlin (12/2021- 06/2022)</h5>
-<ul>
-  <li>Working on Customer Experience model KPIs & Article Lifecycle Management KPIs</li>
-  <li>Ensuring the Quality Assurance of the SLAs</li>
-  <li>Guide to newly integrated partners for their better performance</li>
-  <hr class="hrp">
-  </ul>
-</ul>
-<h4>Junior Service Engineer</h4>
-<h5>Shree Motor Agencies, Chennai (01/2019- 02/2020)</h5>
-<ul>
-  <li>Identify the cause of the gearbox malfunction and assign a technician to repair it</li>
-  <li>Tracked quality issues with manufacturer, external suppliers and internal plant operations</li>
-  <li>Assisting the PDI technician</li>
-  </ul>
-  <hr>
-  <h3>Education</h3>
-  <h4>Master's in Engineering- Sustainable Technology Management Mobility and Automotive Industry</h4>
-  <h5>SRH Berlin University of Applied Sciences, Berlin (03/2020- 02/2023)</h5>
-  <h6>Courses</h6>
-  <ul>
-    <li>Battery Electric Vehicles and Charging Infrastructure</li>
-    <li>Product Lifecycle Management incl. CRM and SCM</li>
-    <li>Future Mobility Concepts</li>
-    <li>New Mobility & Automotive Technologies</li>
-    <hr class="hrp">
-    </ul>
-  <h4>Bachelor - Mechanical Engineering</h4>
-  <h5>Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology, Chennai (07/2015- 05/2019)</h5>
-  <h6>Courses</h6>
-  <ul>
-      <li>Project Management</li>
-      <li>Industrial Engineering</li>
-  </ul>
-<hr>
-<h3>Projects</h3>
-<ul>
- <li><h4>Master Thesis- Home Charging Reimbursement via Connected Car (09/2022-01/2023)</h4></li>
- <hr class="hrp">
- <li><h4>TTM & Operational Excellence (01/2022-04/2022)</h4></li>
- <p>Defined clear operational quality requirements during the early stages of partner education (PR & IM ) in order to ensure the success of the Partner once the live stage has arrived without compromising TTM.</p>
-<hr class="hrp">
-<li><h4>Analysis of Value and Waste of a Production Line (03/2021-07/2021)</h4></li>
-<p>Analysis of value and waste in a production line for an automotive brake drum was performed. A thorough analysis of values and waste for an automotive brake drum by using VSM techniques was conducted.</p>
-<p>Feasible improvements in the manufacturing processes shall be achieved by adopting to lean production techniques. Value Stream Mapping (VSM) is a lean tool used to identify lean techniques.</p>
-<hr class="hrp">
-<li><h4>Integrated E-Ticketing for Public transport and Micro Mobility services (Concept and roadmap) (03/2021-07/2021)</h4></li>
-<p>Defined pain points and developed ideas to create an app to integrate public transport services and micro mobility services.</p>
-<p>Created a roadmap to simplify ticketing services for consumers with simplest methods and single ticket from initial point to destination.</p>
-<hr class="hrp">
-<li><h4>Optimizing the deployment of charging infrastructure from a customer perspective (12/2020-05/2021)</h4></li>
-<p>This project focuses on automated charging systems for electric vehicles and discusses various factors that affects location selection for electric vehicle charging. The first part explains various factors that influence the location selection of charging stations for electric vehicles.</p>
-<p>A market survey was performed in order to develop a futuristic and customer-centric design strategy for electric charging infrastructure. The last part discusses key design and operations strategies of electric charging infrastructure.</p>
-<hr class="hrp">
-<li><h4>Product Life Cycle Management for E-bike Solutions company (11/2020- 02/2021)</h4></li>
-<p>A complete product life cycle assessment of E-bikes from market survey to sales and marketing was done. As the lead of product planning team, I played a pivotal role in product research, task flow- chart mapping, communication and data transfer with other teams, plotting requirements management, and developed strategy in the workflow.</p>
-<p>The End-of-life of the product with overall product timeline was set by the product planning team. All the other teams such as prototype development, process planning, production, and sales teams worked in harmony and assessed the life cycle of E-bikes.</p>
-<hr class="hrp">
-<li><h4>Investigation of cavitation erosion and corrosion on steels (12/2018- 04/2019)</h4></li>
-<hr class="hrp">
-<li><h4>Performance & emission test on 4 stroke single cylinder spark ignition engine with modified intake manifold (04/2018- 10/2018)</h4></li>
-<hr class="hrp">
-<li><h4>Web development projects</h4></li>
-<ul>
-<li><p> Tindog - My second website development with CSS - <a href="https://ramanuja-sreaus.github.io/TinDog/">Link</a></p></li>
-<li><p> Web design (UX/UI) - Using Cava tool - <a href="https://ram-resort.my.canva.site/">Link</a></p></li> 
-<li><p> Dice game -First project with Java script - <a href="https://ramanuja-sreaus.github.io/Dice-game/">Link</a></p></li> 
-</ul>
-</ul>
-<hr>
-<h3>Achievements</h3>
-<ul>
-  <li>Reduce the rate of rejection for partner during article onboarding by 55%</li>
-  <li>Implemented 5s in shopfloor and increased productivity 2.3%</li>
-</ul>
-<hr>
-<h3>Certifications</h3>
-<ul>
-  <li>Scrum Master PSM 1 - Scrum Master Certification - Agile 2022</li>
-  <li>API and Web Service Introduction</li>
-  <li>The Complete SQL Bootcamp 2022: Go from Zero to Hero</li>
-  <li>Lean Six Sigma Yellow Belt Certification</li>
-  <li>Siemens Mechatronic Systems Certification Program Level 2</li>
-  <li>Siemens Mechatronic Systems Certification Program Level 1</li>
-  <li>Master Diploma in Product Design and Analysis</li>
-  <li>Lean Manufacturing</li>
-  <li>Smart Manufacturing</li>
-  <li>Introduction to Micro machining</li>
-</ul>
-<hr>
-<h3>Technical Skills</h3>
-<table>
-  <tr>
-    <td>MS Office, </td>
-    <td>Power BI, </td>
-    <td>Salesforce, </td>
-    <td>HTML, </td>
-    <td>SQL, </td>
-    <td>Asana </td>
-  </tr>
-  <tr>
-    <td>Tableau, </td>
-    <td>JIRA, </td>
-    <td>Confluence, </td>
-    <td>R- Program, </td>
-    <td>Python </td>
-  </tr>
-</table>
-<hr>
-<h3>Soft Skills</h3>
-<table>
-  <tr>
-    <td>Flexibility and Adaptability,</td>
-    <td>Communication, </td>
-    <td>Reliable, </td>
-    <td>Problem-solving, </td>
-    <td>Forecasting</td>
-  </tr>
-</table>
-<hr>
-<h3>Languages</h3>
-  <table>
-    <tr>
-      <td>English</td>
-      <td>⭐⭐⭐⭐⭐</td>
-    </tr>
-    <tr>
-      <td>German</td>
-      <td>⭐⭐⭐</td>
-      </tr>
-      <tr>
-      <td>Sanskrit</td>
-      <td>⭐⭐⭐</td>
-      </tr>
-      <tr>
-      <td>Tamil</td>
-      <td>⭐⭐⭐⭐⭐</td>
-    </tr>
-  </table>
-  </body>
+  .cover{position:relative;margin-top:24px;height:clamp(240px,38vw,460px);border-radius:8px;overflow:hidden;background:#1d2a22}
+  .cover-img{position:absolute;inset:0;background:url("cover.jpg") center 62%/cover no-repeat;transform:scale(1.06);animation:coverIn 1.6s cubic-bezier(.2,.7,.2,1) forwards}
+  .cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,10,.05) 40%,rgba(8,12,10,.62))}
+  @keyframes coverIn{to{transform:scale(1)}}
+  .cover-bar{position:absolute;left:0;right:0;bottom:0;z-index:1;display:flex;justify-content:space-between;gap:12px;padding:22px 28px;color:rgba(255,255,255,.88)}
+  .hero{padding:64px 0 72px;border-bottom:1px solid var(--line)}
+  .hero-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:44px;color:var(--muted)}
+  .status{display:inline-flex;align-items:center;gap:10px}
+  .status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--volt);animation:pulse 2.4s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(46,229,157,.55)}70%{box-shadow:0 0 0 10px rgba(46,229,157,0)}100%{box-shadow:0 0 0 0 rgba(46,229,157,0)}}
+  .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,7.4vw,6.6rem);line-height:.98;letter-spacing:-.025em;margin:0;max-width:1100px}
+  .hero h1 em{color:var(--accent)}
+  .hero-grid{display:grid;grid-template-columns:1fr 300px;gap:64px;align-items:center;margin-top:56px}
+  .hero-intro{font-size:clamp(1.08rem,1.5vw,1.25rem);line-height:1.6;color:var(--muted);max-width:640px;margin:0 0 36px}
+  .hero-intro strong{color:var(--ink);font-weight:500}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+  .hero-cta .pill{height:48px;padding:0 24px;font-size:15px}
+  .portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;border-radius:4px;display:block;background:var(--paper)}
+  .portrait figcaption{display:flex;justify-content:space-between;margin-top:12px;color:var(--muted)}
+
+  .worked{padding:28px 0;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:40px;flex-wrap:wrap}
+  .worked .mono{color:var(--faint);white-space:nowrap}
+  .companies{display:flex;gap:44px;flex-wrap:wrap;align-items:center}
+  .companies span{font-family:var(--serif);font-size:24px;color:var(--muted);letter-spacing:-.01em}
+
+  section{padding:120px 0 0}
+  .sec-label{display:grid;grid-template-columns:200px 1fr;gap:32px;margin-bottom:56px;align-items:baseline}
+  .sec-label .mono{color:var(--accent)}
+  .sec-label h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.04;letter-spacing:-.02em;margin:0;max-width:760px}
+  .sec-label h2 em{color:var(--muted)}
+
+  .numbers{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+  .n{padding:36px 32px 36px 0;border-bottom:1px solid var(--line)}
+  .n:not(:nth-child(3n)){border-right:1px solid var(--line)}
+  .n:not(:nth-child(3n+1)){padding-left:32px}
+  .n b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,5.4vw,4.6rem);line-height:1;letter-spacing:-.03em}
+  .n span{display:block;margin-top:12px;color:var(--muted);font-size:15px}
+
+  .cases{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+  .case{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:40px;display:flex;flex-direction:column;min-height:400px;transition:transform .35s ease,border-color .35s}
+  .case:hover{transform:translateY(-4px);border-color:var(--accent)}
+  .case.feature{grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr;gap:56px;min-height:0;background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .case.feature .case-meta,.case.feature p,.case.feature dt,.case.feature .metric small{color:color-mix(in srgb,var(--bg) 62%,transparent)}
+  .case.feature .metric{color:var(--volt)}
+  .case-meta{display:flex;justify-content:space-between;gap:12px;color:var(--muted);margin-bottom:40px}
+  .case h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,2.8vw,2.4rem);line-height:1.08;letter-spacing:-.015em;margin:0 0 16px}
+  .case p{color:var(--muted);margin:0 0 20px;font-size:15.5px}
+  .metric{font-family:var(--serif);font-size:clamp(3rem,5.6vw,5rem);line-height:.9;letter-spacing:-.03em;color:var(--accent);margin-top:auto;padding-top:28px}
+  .metric small{display:block;font-family:var(--sans);font-size:14px;letter-spacing:0;color:var(--muted);margin-top:12px;line-height:1.4}
+  dl{margin:0;display:grid;gap:22px;align-content:center}
+  dt{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+  dd{margin:0;font-size:16px;line-height:1.55}
+
+  .caps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+  .cap{padding:40px 36px 44px 0;border-bottom:1px solid var(--line)}
+  .cap:not(:last-child){border-right:1px solid var(--line)}
+  .cap:not(:first-child){padding-left:36px}
+  .cap .mono{color:var(--faint)}
+  .cap h3{font-family:var(--serif);font-weight:400;font-size:2rem;line-height:1.1;margin:18px 0 14px;letter-spacing:-.01em}
+  .cap p{color:var(--muted);margin:0 0 24px;font-size:15px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tags span{font-size:13px;padding:5px 11px;border:1px solid var(--line);border-radius:999px}
+
+  .roles{border-top:1px solid var(--line)}
+  .role{border-bottom:1px solid var(--line)}
+  .role summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:200px 1.3fr 1fr 32px;gap:32px;align-items:center;padding:30px 0;transition:padding .25s}
+  .role summary::-webkit-details-marker{display:none}
+  .role summary:hover{padding-left:12px}
+  .role .when{color:var(--muted)}
+  .role h3{margin:0;font-family:var(--serif);font-weight:400;font-size:1.75rem;line-height:1.15;letter-spacing:-.01em}
+  .role .co{color:var(--muted);font-size:15px}
+  .plus{width:28px;height:28px;border:1px solid var(--line);border-radius:50%;position:relative;justify-self:end;transition:background .3s}
+  .plus::before,.plus::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:1.5px;background:var(--ink);transform:translate(-50%,-50%)}
+  .plus::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .3s}
+  .role[open] .plus{background:var(--ink)}
+  .role[open] .plus::before,.role[open] .plus::after{background:var(--bg)}
+  .role[open] .plus::after{transform:translate(-50%,-50%) rotate(0)}
+  .role ul{margin:0 0 36px;padding:0 0 0 232px;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 40px}
+  .role li{color:var(--muted);font-size:15px;padding-left:20px;position:relative}
+  .role li::before{content:"→";position:absolute;left:0;color:var(--accent)}
+  .role li b{color:var(--ink);font-weight:500}
+
+  .edu-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px}
+  .edu{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:32px;display:flex;flex-direction:column}
+  .edu .mono{color:var(--faint)}
+  .edu h3{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.15;margin:16px 0 10px}
+  .edu p{color:var(--muted);margin:0;font-size:15px}
+  .edu .grade{margin-top:auto;padding-top:22px;display:flex;justify-content:space-between;font-size:14px}
+  .edu .grade span{color:var(--muted)}
+  .lang{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+  .lang:last-child{border:0;padding-bottom:0}
+  .lang b{font-family:var(--serif);font-weight:400;font-size:1.45rem}
+  .lang span{color:var(--muted);font-size:14px}
+
+  .contact{padding:140px 0 72px;text-align:center}
+  .contact .mono{color:var(--accent)}
+  .contact h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,7.6vw,6.6rem);line-height:1;letter-spacing:-.025em;margin:24px auto 40px;max-width:1000px}
+  .contact h2 em{color:var(--accent)}
+  .mail{display:inline-block;font-family:var(--serif);font-size:clamp(1.5rem,3.4vw,2.6rem);border-bottom:1px solid var(--line);padding-bottom:6px;transition:border-color .2s,color .2s}
+  .mail:hover{border-color:var(--accent);color:var(--accent)}
+  .contact .hero-cta{justify-content:center;margin-top:40px}
+  footer{border-top:1px solid var(--line);padding:28px 0 40px;display:flex;justify-content:space-between;color:var(--faint);flex-wrap:wrap;gap:12px}
+
+  .projects{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr}
+  .proj{padding:34px 36px 36px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:56px 1fr;gap:0 8px}
+  .proj:nth-child(odd){border-right:1px solid var(--line)}
+  .proj:nth-child(even){padding-left:36px;padding-right:0}
+  .proj .idx{font-family:var(--serif);font-size:1.6rem;color:var(--accent);line-height:1.2}
+  .proj .mono{color:var(--faint);display:block;margin-bottom:8px}
+  .proj h3{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.15;letter-spacing:-.01em;margin:0 0 10px}
+  .proj p{color:var(--muted);margin:0;font-size:15px}
+  .proj .kind{display:inline-block;margin-top:14px;font-size:12.5px;padding:4px 10px;border-radius:999px;background:var(--soft);color:var(--accent)}
+  .web{margin-top:40px;display:grid;grid-template-columns:200px repeat(3,1fr);gap:24px;align-items:stretch}
+  .web>.mono{color:var(--accent);padding-top:22px}
+  .web a{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:22px 24px;display:flex;flex-direction:column;gap:6px;transition:border-color .25s,transform .25s}
+  .web a:hover{border-color:var(--accent);transform:translateY(-3px)}
+  .web a b{font-family:var(--serif);font-weight:400;font-size:1.4rem;display:flex;justify-content:space-between}
+  .web a b i{font-style:normal;color:var(--accent);font-family:var(--sans);font-size:16px}
+  .web a span{color:var(--muted);font-size:14px}
+  .soft{margin-top:24px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+  .soft .mono{color:var(--faint)}
+  .courses{margin:18px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+  .courses li{font-size:12.5px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;color:var(--muted)}
+  .edu .grade{border-top:1px solid var(--line);margin-top:22px}
+  .creds{display:grid;grid-template-columns:1.2fr 1fr;gap:24px}
+  .panel{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:36px}
+  .panel>.mono{color:var(--accent)}
+  .cert-list{list-style:none;margin:20px 0 0;padding:0;counter-reset:c}
+  .cert-list li{counter-increment:c;display:grid;grid-template-columns:40px 1fr;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .cert-list li:last-child{border:0;padding-bottom:0}
+  .cert-list li::before{content:counter(c,decimal-leading-zero);font-family:var(--mono);font-size:12px;color:var(--faint);padding-top:3px}
+  .cert-list small{display:block;color:var(--muted);font-size:13px}
+  .ach-list{list-style:none;margin:20px 0 0;padding:0}
+  .ach-list li{padding:14px 0 14px 28px;border-bottom:1px solid var(--line);color:var(--muted);font-size:15px;position:relative}
+  .ach-list li:last-child{border:0;padding-bottom:0}
+  .ach-list li::before{content:"";position:absolute;left:0;top:22px;width:12px;height:12px;border-radius:50%;border:2px solid var(--accent)}
+  .ach-list li b{color:var(--ink);font-weight:500}
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.cover-img{animation:none;transform:none}.reveal{opacity:1;transform:none;transition:none}.status::before{animation:none}html{scroll-behavior:auto}}
+
+  @media (max-width:1000px){
+    .hero-grid{grid-template-columns:1fr 240px;gap:40px}
+    .sec-label{grid-template-columns:1fr;gap:14px}
+    .case.feature{grid-template-columns:1fr;gap:32px}
+    .caps{grid-template-columns:1fr}
+    .cap,.cap:not(:first-child){padding:32px 0}.cap:not(:last-child){border-right:0}
+    .role summary{grid-template-columns:150px 1fr 32px;row-gap:4px}
+    .role .co{grid-column:2;grid-row:2}
+    .role .plus{grid-column:3;grid-row:1/3}
+    .role ul{padding-left:182px;grid-template-columns:1fr}
+    .edu-grid{grid-template-columns:1fr 1fr}
+    .web{grid-template-columns:1fr 1fr 1fr}.web>.mono{grid-column:1/-1;padding:0}
+    .creds{grid-template-columns:1fr}
+  }
+  @media (max-width:720px){
+    .wrap{padding:0 20px}
+    .nav-links{display:none}
+    .hero{padding:36px 0 48px}
+    .cover{margin-top:12px;border-radius:6px}
+    .cover-bar{padding:14px 16px}.cover-bar span:last-child{display:none}
+    .hero-top{margin-bottom:28px;flex-direction:column;align-items:flex-start;gap:8px}
+    .hero-grid{grid-template-columns:1fr;gap:36px;margin-top:32px}
+    .portrait{max-width:220px;order:-1}
+    .worked{gap:14px}
+    .companies{gap:8px 22px}.companies span{font-size:19px}
+    section{padding-top:88px}
+    .sec-label{margin-bottom:36px}
+    .numbers{grid-template-columns:1fr 1fr}
+    .n,.n:not(:nth-child(3n+1)){padding:26px 14px 26px 0;border-right:0}
+    .n:nth-child(odd){border-right:1px solid var(--line)}
+    .n:nth-child(even){padding-left:16px}
+    .cases{grid-template-columns:1fr}
+    .case{padding:28px;min-height:0}
+    .case-meta{margin-bottom:28px}
+    .role summary{grid-template-columns:1fr 28px;gap:6px 16px;padding:24px 0}
+    .role .when{grid-column:1;grid-row:1}
+    .role h3{grid-column:1;grid-row:2;font-size:1.45rem}
+    .role .co{grid-column:1;grid-row:3}
+    .role .plus{grid-column:2;grid-row:1/4;align-self:center}
+    .role summary:hover{padding-left:0}
+    .role ul{padding-left:0;margin-bottom:28px}
+    .edu-grid{grid-template-columns:1fr}
+    .projects{grid-template-columns:1fr}
+    .proj,.proj:nth-child(even){padding:28px 0;border-right:0;grid-template-columns:44px 1fr}
+    .proj:nth-child(odd){border-right:0}
+    .web{grid-template-columns:1fr}
+    .panel{padding:26px}
+    .contact{padding:100px 0 56px}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">Ramanuja<i>.</i></a>
+    <nav class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#credentials">Certifications</a>
+    </nav>
+    <div class="nav-right">
+      <button class="pill icon-btn" id="themeBtn" aria-label="Toggle dark mode">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <a class="pill solid" href="#contact">Contact</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="cover" role="img" aria-label="Electric car charging at a station in a sunlit forest">
+      <div class="cover-img"></div>
+      <div class="cover-bar mono">
+        <span class="status">Berlin, Germany</span>
+        <span>EV Charging · Roaming · Platform Operations</span>
+      </div>
+    </div>
+    <div class="hero">
+      <h1 class="reveal">Ramanuja Sreaus&nbsp;R&nbsp;S. I keep <em>EV&nbsp;roaming</em> reliable, accurate and&nbsp;billable.</h1>
+      <div class="hero-grid">
+        <div class="reveal">
+          <p class="hero-intro">Four years in EV charging operations. I onboard <strong>CPOs and eMSPs</strong>, run <strong>OCPI, OCPP and OICP</strong> integrations and migrations, and keep tariffs, POI data and invoices correct. I trace problems to their root cause with Grafana and Claude, fix them with engineering and partners, and build AI agents that take the manual work out.</p>
+          <div class="hero-cta">
+            <a class="pill solid" href="#work">See selected work ↓</a>
+            <a class="pill" href="https://www.linkedin.com/in/ramanuja-sreaus-r-s/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+        </div>
+        <figure class="portrait reveal" style="margin:0">
+          <img src="ramanuja.jpg" alt="Portrait of Ramanuja Sreaus R S">
+          <figcaption class="mono"><span>Ramanuja Sreaus</span><span>Berlin</span></figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="worked">
+      <span class="mono">Experience at</span>
+      <div class="companies">
+        <span>Monta</span><span>Plugsurfing</span><span>Digital Charging Solutions</span><span>Paua</span><span>Zalando</span>
+      </div>
+    </div>
+
+    <section id="impact">
+      <div class="sec-label reveal">
+        <span class="mono">01 / Impact</span>
+        <h2>Results from four years <em>on live charging networks.</em></h2>
+      </div>
+      <div class="numbers reveal">
+        <div class="n"><b>20+</b><span>CPOs and eMSPs onboarded, all fully live</span></div>
+        <div class="n"><b>15+</b><span>technical migrations and integrations led</span></div>
+        <div class="n"><b>200+</b><span>invoices reconciled across CPOs, eMSPs and hubs</span></div>
+        <div class="n"><b>€23K</b><span>recovered in an OCPI dispute</span></div>
+        <div class="n"><b>+14.3%</b><span>price accuracy after a POI data rebuild</span></div>
+        <div class="n"><b>66%</b><span>task time saved with an AI agent</span></div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="sec-label reveal">
+        <span class="mono">02 / Selected work</span>
+        <h2>Case studies <em>in roaming, data quality and automation.</em></h2>
+      </div>
+      <div class="cases">
+        <article class="case feature reveal">
+          <div style="display:flex;flex-direction:column">
+            <div class="case-meta mono"><span>Standards · Dispute</span><span>OCPI</span></div>
+            <h3>Recovering €23K by holding a partner to the OCPI standard</h3>
+            <p>A roaming dispute came down to how the protocol had been implemented, so the documentation became the evidence.</p>
+            <div class="metric">€23K<small>won in the dispute</small></div>
+          </div>
+          <dl>
+            <div><dt>Challenge</dt><dd>A €23K dispute with a roaming counterparty.</dd></div>
+            <div><dt>Approach</dt><dd>Used the OCPI documentation to show the counterparty had not implemented the standard correctly.</dd></div>
+            <div><dt>Outcome</dt><dd>Dispute won and the full amount recovered.</dd></div>
+          </dl>
+        </article>
+
+        <article class="case reveal">
+          <div class="case-meta mono"><span>Plugsurfing</span><span>Data quality</span></div>
+          <h3>POI data optimisation</h3>
+          <p>Cleaned outdated POI data and repulled it in full with CPOs and cross-functional teams, across the 5+ CPOs whose tariffs and POI data I managed.</p>
+          <div class="metric">+14.3%<small>price accuracy, and €8K of CDRs reprocessed</small></div>
+        </article>
+
+        <article class="case reveal">
+          <div class="case-meta mono"><span>Plugsurfing</span><span>AI &amp; automation</span></div>
+          <h3>AI agents for tariffs and partner data</h3>
+          <p>Built Microsoft Copilot agents that simplify complex CPO tariffs and automate partner data processing. The framework was adopted across the team.</p>
+          <div class="metric">66%<small>one task cut from 1 hour to 20 minutes</small></div>
+        </article>
+
+        <article class="case reveal">
+          <div class="case-meta mono"><span>Monta</span><span>Partner onboarding</span></div>
+          <h3>Scaling the roaming network</h3>
+          <p>Onboarded new CPOs and eMSPs and led technical migration and integration programs: scoped requirements, coordinated engineering and operations, and launched with minimal disruption to live networks.</p>
+          <div class="metric">20+ · 15+<small>partners live · migrations and integrations led</small></div>
+        </article>
+
+        <article class="case reveal">
+          <div class="case-meta mono"><span>Digital Charging Solutions</span><span>Billing quality</span></div>
+          <h3>CDR validation &amp; CPO performance</h3>
+          <p>Found faulty sub-2-minute sessions that CPOs invoiced with high kWh consumption, worked with CPOs to remove them from invoices, and introduced monthly KPI quality scores per CPO.</p>
+          <div class="metric">Monthly<small>quality score per CPO; several CPOs stopped invoicing faulty sessions</small></div>
+        </article>
+
+        <article class="case reveal">
+          <div class="case-meta mono"><span>Plugsurfing</span><span>Product</span></div>
+          <h3>Roaming logs in the platform</h3>
+          <p>Planned and delivered a front-end feature, tracked in Jira, that made roaming logs visible directly in the platform, so the team no longer had to wait for engineering support to see them.</p>
+          <div class="metric">Self-serve<small>roaming logs for the operations team</small></div>
+        </article>
+
+        <article class="case reveal">
+          <div class="case-meta mono"><span>Zalando · 2022</span><span>TTM &amp; operational excellence</span></div>
+          <h3>Faster time to market for partners</h3>
+          <p>Defined clear operational quality requirements early in partner education, so 10+ partners got their key assortments online and reached live operations faster without compromising quality.</p>
+          <div class="metric">17–25 days<small>to go live, down from 25–30</small></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="sec-label reveal">
+        <span class="mono">03 / Projects</span>
+        <h2>Research &amp; engineering projects <em>from university and beyond.</em></h2>
+      </div>
+      <div class="projects reveal">
+        <article class="proj">
+          <span class="idx">01</span>
+          <div><span class="mono">Sep 2022 – Jan 2023 · Master thesis</span>
+          <h3>Home charging reimbursement via connected cars</h3>
+          <p>Researched home charging reimbursement solutions using connected-vehicle data, written alongside the EV charging role at Paua Tech.</p>
+          <span class="kind">EV charging</span></div>
+        </article>
+        <article class="proj">
+          <span class="idx">02</span>
+          <div><span class="mono">Dec 2020 – May 2021</span>
+          <h3>Optimising charging infrastructure deployment from a customer perspective</h3>
+          <p>Studied the factors that drive site selection for EV charging stations, ran a market survey to shape a customer-centric design strategy, and set out key design and operations strategies for charging infrastructure.</p>
+          <span class="kind">EV charging</span></div>
+        </article>
+        <article class="proj">
+          <span class="idx">03</span>
+          <div><span class="mono">Mar 2021 – Jul 2021 · Concept &amp; roadmap</span>
+          <h3>Integrated e-ticketing for public transport and micromobility</h3>
+          <p>Defined pain points and developed an app concept that combines public transport and micromobility services, with a roadmap towards a single ticket from origin to destination.</p>
+          <span class="kind">Mobility</span></div>
+        </article>
+        <article class="proj">
+          <span class="idx">04</span>
+          <div><span class="mono">Nov 2020 – Feb 2021 · Team lead, product planning</span>
+          <h3>Product lifecycle management for an e-bike company</h3>
+          <p>Led the product planning team through a full e-bike lifecycle assessment, from market survey to sales: product research, task-flow mapping, requirements management and cross-team coordination, through to defining end of life.</p>
+          <span class="kind">Product</span></div>
+        </article>
+        <article class="proj">
+          <span class="idx">05</span>
+          <div><span class="mono">Mar 2021 – Jul 2021</span>
+          <h3>Value and waste analysis of an automotive production line</h3>
+          <p>Applied Value Stream Mapping to a brake drum production line to separate value from waste and identify lean production techniques for feasible process improvements.</p>
+          <span class="kind">Lean manufacturing</span></div>
+        </article>
+        <article class="proj">
+          <span class="idx">06</span>
+          <div><span class="mono">Jan 2022 – Apr 2022 · Zalando</span>
+          <h3>Time to market &amp; operational excellence</h3>
+          <p>Defined operational quality requirements in the early stages of partner education (PR &amp; IM) so partners succeed once live, without compromising time to market.</p>
+          <span class="kind">Operations</span></div>
+        </article>
+        <article class="proj">
+          <span class="idx">07</span>
+          <div><span class="mono">Dec 2018 – Apr 2019 · Bachelor project</span>
+          <h3>Cavitation erosion and corrosion on steels</h3>
+          <p>Investigated how cavitation erosion and corrosion affect steels.</p>
+          <span class="kind">Materials</span></div>
+        </article>
+        <article class="proj">
+          <span class="idx">08</span>
+          <div><span class="mono">Apr 2018 – Oct 2018</span>
+          <h3>Performance &amp; emission testing with a modified intake manifold</h3>
+          <p>Tested the performance and emissions of a 4-stroke single-cylinder spark ignition engine fitted with a modified intake manifold.</p>
+          <span class="kind">Powertrain</span></div>
+        </article>
+      </div>
+      <div class="web reveal">
+        <span class="mono">Web projects</span>
+        <a href="https://ramanuja-sreaus.github.io/TinDog/" target="_blank" rel="noopener"><b>TinDog <i>↗</i></b><span>Second website, built with HTML &amp; CSS</span></a>
+        <a href="https://ram-resort.my.canva.site/" target="_blank" rel="noopener"><b>Resort site <i>↗</i></b><span>UX/UI web design made in Canva</span></a>
+        <a href="https://ramanuja-sreaus.github.io/Dice-game/" target="_blank" rel="noopener"><b>Dice game <i>↗</i></b><span>First JavaScript project</span></a>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="sec-label reveal">
+        <span class="mono">04 / Expertise</span>
+        <h2>What I bring <em>to an EV charging team.</em></h2>
+      </div>
+      <div class="caps reveal">
+        <div class="cap">
+          <span class="mono">A</span>
+          <h3>Roaming &amp; integrations</h3>
+          <p>CPO and eMSP onboarding and migrations, protocol-level troubleshooting, and settlement across hubs.</p>
+          <div class="tags"><span>OCPI</span><span>OCPP</span><span>OICP</span><span>CPO / eMSP onboarding</span><span>Migrations</span><span>Roaming settlement</span></div>
+        </div>
+        <div class="cap">
+          <span class="mono">B</span>
+          <h3>Billing &amp; data quality</h3>
+          <p>Getting prices, locations and invoices right, and measuring partners so they stay right.</p>
+          <div class="tags"><span>CDR processing</span><span>Tariff configuration</span><span>Invoice reconciliation</span><span>POI data quality</span><span>KPI design</span><span>Fraud prevention</span></div>
+        </div>
+        <div class="cap">
+          <span class="mono">C</span>
+          <h3>AI &amp; tooling</h3>
+          <p>AI agents and workflow automation on top of the everyday operations stack.</p>
+          <div class="tags"><span>Claude</span><span>Microsoft Copilot</span><span>AI agents</span><span>SQL</span><span>Python</span><span>R</span><span>HTML</span><span>Grafana</span><span>Power BI</span><span>Tableau</span><span>Jira</span><span>Confluence</span><span>Asana</span><span>Salesforce</span><span>Zendesk</span><span>REST APIs</span><span>Postman</span><span>MS Office</span><span>Agile / Scrum</span></div>
+        </div>
+      </div>
+      <div class="soft reveal">
+        <span class="mono">Soft skills</span>
+        <div class="tags"><span>Flexibility &amp; adaptability</span><span>Communication</span><span>Reliability</span><span>Problem-solving</span><span>Forecasting</span></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="sec-label reveal">
+        <span class="mono">05 / Experience</span>
+        <h2>Career <em>so far.</em></h2>
+      </div>
+      <div class="roles reveal">
+        <details class="role" open>
+          <summary><span class="when mono">Apr – Sep 2026</span><h3>Technical Roaming Operations Manager</h3><span class="co">Monta Platform GmbH, Berlin</span><span class="plus"></span></summary>
+          <ul>
+            <li>Onboarded <b>20+ new CPOs and eMSPs</b>, all fully live, scaling the roaming network.</li>
+            <li>Led <b>15+ technical migration and integration programs</b>, launched with minimal disruption to live networks.</li>
+            <li>Configured and managed tariffs on the Monta platform.</li>
+            <li>Analysed OCPI/OCPP/OICP logs with Grafana and Claude to diagnose issues and improve charging reliability.</li>
+            <li>Ran invoice reconciliation and approval workflows for <b>200+ invoices</b> across CPOs, eMSPs and hubs.</li>
+          </ul>
+        </details>
+        <details class="role">
+          <summary><span class="when mono">Jan 2024 – Mar 2026</span><h3>Partner &amp; Service Manager</h3><span class="co">Plugsurfing GmbH, Berlin</span><span class="plus"></span></summary>
+          <ul>
+            <li>Managed tariffs and POI data for 5+ CPOs; a POI cleanup and repull improved price accuracy by <b>14.3%</b> and led to <b>€8K of CDRs</b> being reprocessed.</li>
+            <li>Scored CPOs monthly on CDR quality with a KPI model, keeping partner data compliant.</li>
+            <li>Delivered a front-end roaming log feature that cut the wait for engineering support.</li>
+            <li>Built Microsoft Copilot AI agents adopted across the team; one cut a task by <b>66%</b>.</li>
+            <li>Responded to fraud incidents in Eastern Europe by raising card reservation amounts to protect revenue.</li>
+          </ul>
+        </details>
+        <details class="role">
+          <summary><span class="when mono">May – Dec 2023</span><h3>Business Analysis &amp; Technical Partner Management Intern</h3><span class="co">Digital Charging Solutions GmbH, Berlin</span><span class="plus"></span></summary>
+          <ul>
+            <li>Provided technical support to OEM and fleet customers.</li>
+            <li>Analysed and improved CPO invoice quality and monitored CPO quality KPIs.</li>
+            <li>Identified faulty short sessions invoiced with high kWh; several CPOs stopped invoicing them.</li>
+            <li>Improved app authentication, raising the successful charge start rate by <b>2%</b>.</li>
+            <li>Improved POI data quality for Dutch CPOs.</li>
+          </ul>
+        </details>
+        <details class="role">
+          <summary><span class="when mono">Sep 2022 – Apr 2023</span><h3>EV Charging Intern, Technical Operations</h3><span class="co">Paua Tech, Berlin</span><span class="plus"></span></summary>
+          <ul>
+            <li>Integrated four business fleets, supported their technical operations and managed fleet dashboard analytics.</li>
+            <li>Handled billing and invoicing for 5+ fleet customers.</li>
+            <li>Master thesis: <i>Home charging reimbursement solutions via connected vehicles.</i></li>
+          </ul>
+        </details>
+        <details class="role">
+          <summary><span class="when mono">Dec 2021 – Jun 2022</span><h3>Partner Success Management Intern</h3><span class="co">Zalando SE, Berlin</span><span class="plus"></span></summary>
+          <ul>
+            <li>Onboarded and managed 10+ partners, bringing key assortments online faster (25–30 → 17–25 days).</li>
+            <li>Monitored partner KPIs and delivered regular reports and recommendations.</li>
+            <li>Reduced the partner rejection rate during article onboarding by <b>55%</b>.</li>
+            <li>Worked on customer-experience and article-lifecycle KPIs and quality-assured partner SLAs.</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="sec-label reveal">
+        <span class="mono">06 / Education</span>
+        <h2>Engineering roots, <em>sustainable mobility focus.</em></h2>
+      </div>
+      <div class="edu-grid reveal">
+        <div class="edu">
+          <span class="mono">2020 – 2023</span>
+          <h3>M.E. Sustainable Technology Management, Mobility &amp; Automotive Industry</h3>
+          <p>SRH Berlin University of Applied Sciences</p>
+          <ul class="courses"><li>Battery electric vehicles &amp; charging infrastructure</li><li>Product lifecycle management incl. CRM &amp; SCM</li><li>Future mobility concepts</li><li>New mobility &amp; automotive technologies</li></ul>
+          <div class="grade"><span>GPA</span><b>1.9</b></div>
+        </div>
+        <div class="edu">
+          <span class="mono">2015 – 2019</span>
+          <h3>B.Tech. Mechanical Engineering</h3>
+          <p>Vel Tech Rangarajan Dr. Sagunthala R&amp;D Institute of Science and Technology, Chennai</p>
+          <ul class="courses"><li>Project management</li><li>Industrial engineering</li></ul>
+          <div class="grade"><span>CGPA</span><b>7.41</b></div>
+        </div>
+        <div class="edu">
+          <span class="mono">Languages</span>
+          <div style="margin-top:8px">
+            <div class="lang"><b>English</b><span>Bilingual</span></div>
+            <div class="lang"><b>Tamil</b><span>Native</span></div>
+            <div class="lang"><b>German</b><span>A2, improving</span></div>
+            <div class="lang"><b>Sanskrit</b><span>Intermediate</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="credentials">
+      <div class="sec-label reveal">
+        <span class="mono">07 / Credentials</span>
+        <h2>Certifications <em>&amp; achievements.</em></h2>
+      </div>
+      <div class="creds reveal">
+        <div class="panel">
+          <span class="mono">Certifications</span>
+          <ol class="cert-list">
+            <li><div>Professional Scrum Master (PSM I)<small>Agile, 2022</small></div></li>
+            <li><div>The Complete SQL Bootcamp<small>Zero to Hero, 2022</small></div></li>
+            <li><div>API and Web Service Introduction</div></li>
+            <li><div>Lean Six Sigma Yellow Belt</div></li>
+            <li><div>Siemens Mechatronic Systems Certification Program<small>Levels 1 and 2</small></div></li>
+            <li><div>Master Diploma in Product Design and Analysis</div></li>
+            <li><div>Lean Manufacturing</div></li>
+            <li><div>Smart Manufacturing</div></li>
+            <li><div>Introduction to Micromachining</div></li>
+          </ol>
+        </div>
+        <div class="panel">
+          <span class="mono">Other achievements</span>
+          <ul class="ach-list">
+            <li>Won a <b>€23K dispute</b> by using the OCPI documentation to show the counterparty had not implemented the standard correctly.</li>
+            <li>Identified <b>two root causes</b> of unsuccessful CDR deliveries, enabling targeted process improvements.</li>
+            <li>Introduced <b>CDR quality scoring</b> for two top-tier CPOs.</li>
+            <li>Integrated <b>four business EV fleets</b> into the company's platform.</li>
+            <li>Reduced the partner rejection rate during article onboarding by <b>55%</b> at Zalando.</li>
+            <li>Implemented <b>5S</b> on the shop floor and increased productivity by <b>2.3%</b>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="contact" id="contact">
+      <span class="mono reveal">08 / Contact</span>
+      <h2 class="reveal">Let's work on <em>EV charging</em> together.</h2>
+      <a class="mail reveal" href="mailto:sreaus006@gmail.com">sreaus006@gmail.com</a>
+      <div class="hero-cta reveal">
+        <a class="pill solid" href="mailto:sreaus006@gmail.com">Send an email</a>
+        <a class="pill" href="https://www.linkedin.com/in/ramanuja-sreaus-r-s/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+
+    <footer class="mono">
+      <span>© <span id="yr">2026</span> Ramanuja Sreaus R S</span>
+      <span>Berlin, Germany</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </div>
+</main>
+
+<script>
+  (function(){
+    var root=document.documentElement;
+    document.getElementById('themeBtn').addEventListener('click',function(){
+      var d=root.getAttribute('data-theme')==='dark';
+      if(d)root.removeAttribute('data-theme');else root.setAttribute('data-theme','dark');
+      try{localStorage.setItem('theme',d?'light':'dark')}catch(e){}
+    });
+    document.getElementById('yr').textContent=new Date().getFullYear();
+    var nav=document.getElementById('nav');
+    addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>8)},{passive:true});
+    var els=document.querySelectorAll('.reveal');
+    if('IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+      els.forEach(function(el){io.observe(el)});
+    }else{els.forEach(function(el){el.classList.add('in')})}
+  })();
+</script>
+</body>
 </html>
