@@ -104,15 +104,15 @@
 
 
   .cases{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-  .case{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:40px;display:flex;flex-direction:column;min-height:400px;transition:transform .35s ease,border-color .35s}
+  .case{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:40px;display:flex;flex-direction:column;min-height:0;transition:transform .35s ease,border-color .35s}
   .case:hover{transform:translateY(-4px);border-color:var(--accent)}
   .case.feature{grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr;gap:56px;min-height:0;background:var(--ink);color:var(--bg);border-color:var(--ink)}
   .case.feature .case-meta,.case.feature p,.case.feature dt,.case.feature .metric small{color:color-mix(in srgb,var(--bg) 62%,transparent)}
   .case.feature .metric{color:var(--volt)}
-  .case-meta{display:flex;justify-content:space-between;gap:12px;color:var(--muted);margin-bottom:40px}
+  .case-meta{display:flex;justify-content:space-between;gap:12px;color:var(--muted);margin-bottom:28px}
   .case h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,2.8vw,2.4rem);line-height:1.08;letter-spacing:-.015em;margin:0 0 16px}
   .case p{color:var(--muted);margin:0 0 20px;font-size:15.5px}
-  .metric{font-family:var(--serif);font-size:clamp(3rem,5.6vw,5rem);line-height:.9;letter-spacing:-.03em;color:var(--accent);margin-top:auto;padding-top:28px}
+  .metric{font-family:var(--serif);font-size:clamp(3rem,5.6vw,5rem);line-height:.9;letter-spacing:-.03em;color:var(--accent);margin-top:auto;padding-top:12px}
   .metric small{display:block;font-family:var(--sans);font-size:14px;letter-spacing:0;color:var(--muted);margin-top:12px;line-height:1.4}
   dl{margin:0;display:grid;gap:22px;align-content:center}
   dt{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
@@ -190,7 +190,7 @@
   .proj .mono{color:var(--faint);display:block;margin-bottom:8px}
   .proj h3{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.15;letter-spacing:-.01em;margin:0 0 10px}
   .proj p{color:var(--muted);margin:0;font-size:15px}
-  .proj .kind{display:inline-block;margin-top:14px;font-size:12.5px;padding:4px 10px;border-radius:999px;background:var(--soft);color:var(--accent)}
+  .proj .kind,.pcard .kind{display:inline-block;margin-top:14px;font-size:12.5px;padding:4px 10px;border-radius:999px;background:var(--soft);color:var(--accent)}
   .web{margin-top:40px;display:grid;grid-template-columns:200px repeat(3,1fr);gap:24px;align-items:stretch}
   .web>.mono{color:var(--accent);padding-top:22px}
   .web a{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:22px 24px;display:flex;flex-direction:column;gap:6px;transition:border-color .25s,transform .25s}
@@ -266,6 +266,19 @@
   .ach-big{font-family:var(--serif);font-size:2.8rem;line-height:1;margin:22px 0 12px;color:#2ee59d}
   .ach-big small{display:block;font-family:var(--sans);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#a9b4ae;margin-top:8px}
   .ach-card p{margin:0;font-size:15px;line-height:1.55;color:#cfd7d2}
+  .pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .pcard{position:relative;overflow:hidden;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px 26px 26px;display:flex;flex-direction:column;transition:transform .3s,border-color .3s,box-shadow .3s}
+  .pcard::before{content:"";position:absolute;left:0;top:0;height:3px;width:56px;background:linear-gradient(90deg,var(--accent),var(--volt));transition:width .45s}
+  .pcard:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line));box-shadow:0 14px 34px rgba(11,122,79,.1)}
+  .pcard:hover::before{width:100%}
+  .pcard.feature{grid-column:span 2;background:linear-gradient(135deg,var(--soft),transparent 60%),var(--paper)}
+  .pc-top{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+  .pc-top .mono{color:var(--faint);flex:1}
+  .pc-n{font-family:var(--serif);font-size:1.5rem;color:var(--accent);line-height:1}
+  .pcard h3{font-family:var(--serif);font-weight:400;font-size:1.45rem;line-height:1.18;letter-spacing:-.01em;margin:0 0 10px}
+  .pcard.feature h3{font-size:1.9rem}
+  .pcard p{color:var(--muted);margin:0 0 18px;font-size:15px}
+  .pcard .kind{margin-top:auto;align-self:flex-start}
   .ic{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--accent);flex:none}
   .ic svg{width:22px;height:22px}
   .ic.sm{width:28px;height:28px;border-radius:8px}
@@ -302,6 +315,8 @@
   .profile .hero-cta{align-items:center}
   .contact{text-align:left}
   .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+  .contact-grid:not(:has(form:not([hidden]))){grid-template-columns:1fr}
+  .contact-form[hidden]{display:none}
   .contact-intro .mono{color:var(--accent)}
   .contact .contact-intro h2{font-size:clamp(2.6rem,5.4vw,4.8rem);margin:20px 0 24px;max-width:none}
   .contact-intro p{color:var(--muted);font-size:1.1rem;margin:0 0 24px}
@@ -339,7 +354,8 @@
     .creds{grid-template-columns:1fr}
     .ach-grid,.cert-stats{grid-template-columns:1fr}
     .contact-grid{grid-template-columns:1fr;gap:40px}
-    .cert-grid{grid-template-columns:1fr 1fr}.ach-panel .ach-list{grid-template-columns:1fr}
+    .cert-grid{grid-template-columns:1fr 1fr}
+    .pgrid{grid-template-columns:1fr 1fr}.ach-panel .ach-list{grid-template-columns:1fr}
   }
   @media (max-width:720px){
     .wrap{padding:0 20px}
@@ -375,6 +391,7 @@
     .role ul{padding-left:0;margin-bottom:28px}
     .edu-grid{grid-template-columns:1fr}
     .projects{grid-template-columns:1fr}
+    .pgrid{grid-template-columns:1fr}.pcard.feature{grid-column:auto}
     .proj,.proj:nth-child(even){padding:28px 0;border-right:0;grid-template-columns:44px 1fr}
     .proj:nth-child(odd){border-right:0}
     .web,.earlier .web{grid-template-columns:1fr}
@@ -469,7 +486,7 @@
             <div class="case-meta mono"><span class="cm"><span class="ic sm"><svg><use href="#i-shield"/></svg></span>Standards · Dispute</span><span>OCPI</span></div>
             <h3>Recovering €23K by holding a partner to the OCPI standard</h3>
             <p>A roaming dispute came down to how the protocol had been implemented, so the documentation became the evidence.</p>
-            <div class="metric">€23K<small>won in the dispute</small></div>
+            <div class="metric">Won<small>full amount recovered from the counterparty</small></div>
           </div>
           <dl>
             <div><dt>Challenge</dt><dd>A €23K dispute with a roaming counterparty.</dd></div>
@@ -482,21 +499,21 @@
           <div class="case-meta mono"><span class="cm"><span class="ic sm"><svg><use href="#i-pin"/></svg></span>Plugsurfing</span><span>Data quality</span></div>
           <h3>POI data optimisation</h3>
           <p>Cleaned outdated POI data and repulled it in full with CPOs and cross-functional teams, across the 5+ CPOs whose tariffs and POI data I managed.</p>
-          <div class="metric">+14.3%<small>price accuracy, and €8K of CDRs reprocessed</small></div>
+          <div class="metric">€8K<small>of CDRs reprocessed after the full repull</small></div>
         </article>
 
         <article class="case reveal">
           <div class="case-meta mono"><span class="cm"><span class="ic sm"><svg><use href="#i-spark"/></svg></span>Plugsurfing</span><span>AI &amp; automation</span></div>
           <h3>AI agents for tariffs and partner data</h3>
           <p>Built Microsoft Copilot agents that simplify complex CPO tariffs and automate partner data processing. The framework was adopted across the team.</p>
-          <div class="metric">66%<small>one task cut from 1 hour to 20 minutes</small></div>
+          <div class="metric">1h → 20m<small>per task; framework adopted across the team</small></div>
         </article>
 
         <article class="case reveal">
           <div class="case-meta mono"><span class="cm"><span class="ic sm"><svg><use href="#i-network"/></svg></span>Monta</span><span>Partner onboarding</span></div>
           <h3>Scaling the roaming network</h3>
           <p>Onboarded new CPOs and eMSPs and led technical migration and integration programs: scoped requirements, coordinated engineering and operations, and launched with minimal disruption to live networks.</p>
-          <div class="metric">20+ · 15+<small>partners live · migrations and integrations led</small></div>
+          <div class="metric">All live<small>every new partner launched with minimal disruption</small></div>
         </article>
 
         <article class="case reveal">
@@ -525,50 +542,38 @@
     <section id="projects" class="art" style="--r:url(bg/solar.svg);--l:url(bg/idea.svg)">
       <div class="sec-label reveal">
         <span class="mono">03 / Projects</span>
-        <h2>Research &amp; engineering projects <em>from university and beyond.</em></h2>
+        <h2>Research projects <em>in EV charging and mobility.</em></h2>
       </div>
-      <div class="projects reveal">
-        <article class="proj">
-          <span class="idx">01</span>
-          <div><span class="mono">Sep 2022 – Jan 2023 · Master thesis</span>
+      <div class="pgrid reveal">
+        <article class="pcard feature">
+          <div class="pc-top"><span class="ic sm"><svg><use href="#i-bolt"/></svg></span><span class="mono">Sep 2022 – Jan 2023 · Master thesis</span><span class="pc-n">01</span></div>
           <h3>Home charging reimbursement via connected cars</h3>
-          <p>Researched home charging reimbursement solutions using connected-vehicle data, written alongside the EV charging role at Paua Tech.</p>
-          <span class="kind">EV charging</span></div>
+          <p>Researched how connected-vehicle data can be used to reimburse drivers for home charging, alongside my EV charging role at Paua.</p>
+          <span class="kind">EV charging</span>
         </article>
-        <article class="proj">
-          <span class="idx">02</span>
-          <div><span class="mono">Dec 2020 – May 2021</span>
-          <h3>Optimising charging infrastructure deployment from a customer perspective</h3>
-          <p>Studied the factors that drive site selection for EV charging stations, ran a market survey to shape a customer-centric design strategy, and set out key design and operations strategies for charging infrastructure.</p>
-          <span class="kind">EV charging</span></div>
+        <article class="pcard">
+          <div class="pc-top"><span class="ic sm"><svg><use href="#i-pin"/></svg></span><span class="mono">Dec 2020 – May 2021</span><span class="pc-n">02</span></div>
+          <h3>Charging infrastructure deployment from a customer perspective</h3>
+          <p>Studied what drives EV charging site selection and ran a market survey to shape a customer-centric design and operations strategy.</p>
+          <span class="kind">EV charging</span>
         </article>
-        <article class="proj">
-          <span class="idx">03</span>
-          <div><span class="mono">Mar 2021 – Jul 2021 · Concept &amp; roadmap</span>
+        <article class="pcard">
+          <div class="pc-top"><span class="ic sm"><svg><use href="#i-network"/></svg></span><span class="mono">Mar – Jul 2021 · Concept &amp; roadmap</span><span class="pc-n">03</span></div>
           <h3>Integrated e-ticketing for public transport and micromobility</h3>
-          <p>Defined pain points and developed an app concept that combines public transport and micromobility services, with a roadmap towards a single ticket from origin to destination.</p>
-          <span class="kind">Mobility</span></div>
+          <p>App concept and roadmap for one ticket covering public transport and micromobility, from origin to destination.</p>
+          <span class="kind">Mobility</span>
         </article>
-        <article class="proj">
-          <span class="idx">04</span>
-          <div><span class="mono">Nov 2020 – Feb 2021 · Team lead, product planning</span>
+        <article class="pcard">
+          <div class="pc-top"><span class="ic sm"><svg><use href="#i-gear"/></svg></span><span class="mono">Nov 2020 – Feb 2021 · Team lead</span><span class="pc-n">04</span></div>
           <h3>Product lifecycle management for an e-bike company</h3>
-          <p>Led the product planning team through a full e-bike lifecycle assessment, from market survey to sales: product research, task-flow mapping, requirements management and cross-team coordination, through to defining end of life.</p>
-          <span class="kind">Product</span></div>
+          <p>Led product planning through a full e-bike lifecycle, from market research and requirements to end of life.</p>
+          <span class="kind">Product</span>
         </article>
-        <article class="proj">
-          <span class="idx">05</span>
-          <div><span class="mono">Mar 2021 – Jul 2021</span>
-          <h3>Value and waste analysis of an automotive production line</h3>
-          <p>Applied Value Stream Mapping to a brake drum production line to separate value from waste and identify lean production techniques for feasible process improvements.</p>
-          <span class="kind">Lean manufacturing</span></div>
-        </article>
-        <article class="proj">
-          <span class="idx">06</span>
-          <div><span class="mono">Jan 2022 – Apr 2022 · Zalando</span>
-          <h3>Time to market &amp; operational excellence</h3>
-          <p>Defined operational quality requirements in the early stages of partner education (PR &amp; IM) so partners succeed once live, without compromising time to market.</p>
-          <span class="kind">Operations</span></div>
+        <article class="pcard">
+          <div class="pc-top"><span class="ic sm"><svg><use href="#i-chart"/></svg></span><span class="mono">Mar – Jul 2021</span><span class="pc-n">05</span></div>
+          <h3>Value and waste analysis of a brake drum production line</h3>
+          <p>Used Value Stream Mapping to separate value from waste and identify lean improvements.</p>
+          <span class="kind">Lean manufacturing</span>
         </article>
       </div>
       <details class="earlier reveal">
@@ -730,7 +735,7 @@
         </div>
         <div class="cert-card">
           <div class="cert-top"><span class="ic"><svg><use href="#i-gear"/></svg></span><h3>Engineering &amp; manufacturing</h3><span class="count">7</span></div>
-          <ol class="certs"><li><span class="badge" title="Siemens">S</span><div class="ct"><b>Siemens Mechatronic Systems Certification Program, Level 2</b><small>Siemens</small></div><span class="yr" title="Aug 2021">2021</span></li><li><span class="badge" title="Siemens">S</span><div class="ct"><b>Siemens Mechatronic Systems Certification Program, Level 1</b><small>Siemens</small></div><span class="yr" title="Jul 2021">2021</span></li><li><span class="badge" title="CADD Centre Training Services">CC</span><div class="ct"><b>Master Diploma in Product Design and Analysis</b><small>CADD Centre Training Services</small></div><span class="yr" title="Jul 2018">2018</span></li><li><span class="badge" title="Vel Tech University">VT</span><div class="ct"><b>Lean Manufacturing</b><small>Vel Tech University</small></div></li><li><span class="badge" title="">·</span><div class="ct"><b>Smart Manufacturing</b></div></li><li><span class="badge" title="Indian Institute of Technology Madras">IIT</span><div class="ct"><b>Introduction to Micromachining</b><small>Indian Institute of Technology Madras</small></div></li><li><span class="badge" title="WABCO">W</span><div class="ct"><b>Air Brake System</b><small>WABCO</small></div></li></ol>
+          <ol class="certs"><li><span class="badge" title="Siemens">S</span><div class="ct"><b>Siemens Mechatronic Systems Certification Program, Level 2</b><small>Siemens</small></div><span class="yr" title="Aug 2021">2021</span></li><li><span class="badge" title="Siemens">S</span><div class="ct"><b>Siemens Mechatronic Systems Certification Program, Level 1</b><small>Siemens</small></div><span class="yr" title="Jul 2021">2021</span></li><li><span class="badge" title="CADD Centre Training Services">CC</span><div class="ct"><b>Master Diploma in Product Design and Analysis</b><small>CADD Centre Training Services</small></div><span class="yr" title="Jul 2018">2018</span></li><li><span class="badge" title="Vel Tech University">VT</span><div class="ct"><b>Lean Manufacturing</b><small>Vel Tech University</small></div></li><li><span class="badge" title="Vel Tech University">VT</span><div class="ct"><b>Smart Manufacturing</b><small>Vel Tech University</small></div></li><li><span class="badge" title="Indian Institute of Technology Madras">IIT</span><div class="ct"><b>Introduction to Micromachining</b><small>Indian Institute of Technology Madras</small></div></li><li><span class="badge" title="WABCO">W</span><div class="ct"><b>Air Brake System</b><small>WABCO</small></div></li></ol>
         </div>
       </div>
       <div class="ach-head reveal"><span class="ic sm"><svg><use href="#i-trophy"/></svg></span><span class="mono">Other achievements</span></div>
@@ -746,13 +751,13 @@
         <div class="contact-intro reveal">
           <span class="mono">08 / Contact</span>
           <h2>Let's work on <em>EV charging</em> together.</h2>
-          <p>Send a message with the form, or reach me directly:</p>
+          <p>The quickest way to reach me is by email or LinkedIn:</p>
           <ul class="contact-links">
             <li><a href="mailto:sreaus006@gmail.com"><span class="icon-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span><span><small class="mono">Email</small>sreaus006@gmail.com</span></a></li>
             <li><a href="https://www.linkedin.com/in/ramanuja-sreaus-r-s/" target="_blank" rel="noopener"><span class="icon-link"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></span><span><small class="mono">LinkedIn</small>ramanuja-sreaus-r-s</span></a></li>
           </ul>
         </div>
-        <form class="contact-form reveal" id="contactForm" action="https://formsubmit.co/sreaus006@gmail.com" method="POST">
+        <form class="contact-form reveal" id="contactForm" hidden action="https://formsubmit.co/sreaus006@gmail.com" method="POST">
           <input type="hidden" name="_subject" value="New message from your portfolio site">
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_next" value="https://ramanuja-sreaus.github.io/CV/?sent=1#contact">
