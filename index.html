@@ -7,8 +7,18 @@
 <meta name="description" content="Portfolio of Ramanuja Sreaus R S, EV charging roaming and platform operations professional in Berlin. OCPI, OCPP, OICP, CPO/eMSP onboarding, tariffs, POI data and invoice reconciliation.">
 <meta property="og:title" content="Ramanuja Sreaus R S | EV Charging Roaming & Platform Operations">
 <meta property="og:description" content="4 years in EV charging roaming: 20+ CPOs & eMSPs onboarded, 15+ migrations led, €23K recovered in an OCPI dispute.">
-<meta property="og:image" content="https://ramanuja-sreaus.github.io/CV/ramanuja.jpg">
-<link rel="icon" href="favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ramanuja-sreaus.github.io/CV/">
+<meta property="og:image" content="https://ramanuja-sreaus.github.io/CV/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ramanuja-sreaus.github.io/CV/">
+<meta name="theme-color" content="#f4f3ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0f0e" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="icon-512.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -165,6 +175,24 @@
   .contact .hero-cta{justify-content:center;margin-top:40px}
   footer{border-top:1px solid var(--line);padding:28px 0 40px;display:flex;justify-content:space-between;color:var(--faint);flex-wrap:wrap;gap:12px}
 
+  .nav-cv svg{width:15px;height:15px}
+  .hero-cta .pill svg{width:16px;height:16px}
+  .earlier{margin-top:28px;border:1px solid var(--line);border-radius:6px;background:var(--paper)}
+  .earlier summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr 28px;gap:24px;align-items:center;padding:22px 28px}
+  .earlier summary::-webkit-details-marker{display:none}
+  .earlier summary .mono{color:var(--accent)}
+  .earlier-sub{color:var(--muted);font-size:15px}
+  .earlier .plus{justify-self:end}
+  .earlier[open] .plus{background:var(--ink)}
+  .earlier[open] .plus::before,.earlier[open] .plus::after{background:var(--bg)}
+  .earlier[open] .plus::after{transform:translate(-50%,-50%) rotate(0)}
+  .earlier-body{padding:0 28px 28px}
+  .earlier-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  .earlier-list li{display:grid;grid-template-columns:200px 1fr;gap:4px 24px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .earlier-list .mono{color:var(--faint);grid-row:span 2;padding-top:4px}
+  .earlier-list b{font-family:var(--serif);font-weight:400;font-size:1.35rem;line-height:1.2}
+  .earlier-list span:last-child{color:var(--muted);font-size:15px}
+  .earlier .web{margin-top:24px;grid-template-columns:repeat(3,1fr)}
   .projects{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr}
   .proj{padding:34px 36px 36px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:56px 1fr;gap:0 8px}
   .proj:nth-child(odd){border-right:1px solid var(--line)}
@@ -221,6 +249,7 @@
     .role ul{padding-left:182px;grid-template-columns:1fr}
     .edu-grid{grid-template-columns:1fr 1fr}
     .web{grid-template-columns:1fr 1fr 1fr}.web>.mono{grid-column:1/-1;padding:0}
+    .earlier-list li{grid-template-columns:1fr}.earlier-list .mono{grid-row:auto}
     .creds{grid-template-columns:1fr}
     .cert-grid{grid-template-columns:1fr 1fr}.ach-panel .ach-list{grid-template-columns:1fr}.ach-panel .ach-list li:nth-last-child(2){border-bottom:1px solid var(--line)}
   }
@@ -256,7 +285,9 @@
     .projects{grid-template-columns:1fr}
     .proj,.proj:nth-child(even){padding:28px 0;border-right:0;grid-template-columns:44px 1fr}
     .proj:nth-child(odd){border-right:0}
-    .web{grid-template-columns:1fr}
+    .web,.earlier .web{grid-template-columns:1fr}
+    .nav-cv{display:none}
+    .earlier summary{grid-template-columns:1fr 28px;padding:18px 20px;gap:4px 12px}.earlier-sub{grid-column:1;font-size:14px}.earlier .plus{grid-column:2;grid-row:1/3}.earlier-body{padding:0 20px 20px}
     .panel{padding:26px}
     .cert-grid{grid-template-columns:1fr}
     .contact{padding:100px 0 56px}
@@ -445,27 +476,21 @@
           <p>Defined operational quality requirements in the early stages of partner education (PR &amp; IM) so partners succeed once live, without compromising time to market.</p>
           <span class="kind">Operations</span></div>
         </article>
-        <article class="proj">
-          <span class="idx">07</span>
-          <div><span class="mono">Dec 2018 – Apr 2019 · Bachelor project</span>
-          <h3>Cavitation erosion and corrosion on steels</h3>
-          <p>Investigated how cavitation erosion and corrosion affect steels.</p>
-          <span class="kind">Materials</span></div>
-        </article>
-        <article class="proj">
-          <span class="idx">08</span>
-          <div><span class="mono">Apr 2018 – Oct 2018</span>
-          <h3>Performance &amp; emission testing with a modified intake manifold</h3>
-          <p>Tested the performance and emissions of a 4-stroke single-cylinder spark ignition engine fitted with a modified intake manifold.</p>
-          <span class="kind">Powertrain</span></div>
-        </article>
       </div>
-      <div class="web reveal">
-        <span class="mono">Web projects</span>
-        <a href="https://ramanuja-sreaus.github.io/TinDog/" target="_blank" rel="noopener"><b>TinDog <i>↗</i></b><span>Second website, built with HTML &amp; CSS</span></a>
-        <a href="https://ram-resort.my.canva.site/" target="_blank" rel="noopener"><b>Resort site <i>↗</i></b><span>UX/UI web design made in Canva</span></a>
-        <a href="https://ramanuja-sreaus.github.io/Dice-game/" target="_blank" rel="noopener"><b>Dice game <i>↗</i></b><span>First JavaScript project</span></a>
-      </div>
+      <details class="earlier reveal">
+        <summary><span class="mono">Earlier projects</span><span class="earlier-sub">Bachelor engineering research and first web projects</span><span class="plus"></span></summary>
+        <div class="earlier-body">
+          <ul class="earlier-list">
+            <li><span class="mono">Dec 2018 – Apr 2019</span><b>Cavitation erosion and corrosion on steels</b><span>Bachelor project investigating how cavitation erosion and corrosion affect steels.</span></li>
+            <li><span class="mono">Apr 2018 – Oct 2018</span><b>Performance &amp; emission testing with a modified intake manifold</b><span>Tested a 4-stroke single-cylinder spark ignition engine fitted with a modified intake manifold.</span></li>
+          </ul>
+          <div class="web">
+            <a href="https://ramanuja-sreaus.github.io/TinDog/" target="_blank" rel="noopener"><b>TinDog <i>↗</i></b><span>Second website, built with HTML &amp; CSS</span></a>
+            <a href="https://ram-resort.my.canva.site/" target="_blank" rel="noopener"><b>Resort site <i>↗</i></b><span>UX/UI web design made in Canva</span></a>
+            <a href="https://ramanuja-sreaus.github.io/Dice-game/" target="_blank" rel="noopener"><b>Dice game <i>↗</i></b><span>First JavaScript project</span></a>
+          </div>
+        </div>
+      </details>
     </section>
 
     <section id="services">
