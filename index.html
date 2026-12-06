@@ -102,12 +102,6 @@
   .sec-label h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.04;letter-spacing:-.02em;margin:0;max-width:none}
   .sec-label h2 em{color:var(--muted)}
 
-  .numbers{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
-  .n{padding:36px 32px 36px 0;border-bottom:1px solid var(--line)}
-  .n:not(:nth-child(3n)){border-right:1px solid var(--line)}
-  .n:not(:nth-child(3n+1)){padding-left:32px}
-  .n b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,5.4vw,4.6rem);line-height:1;letter-spacing:-.03em}
-  .n span{display:block;margin-top:12px;color:var(--muted);font-size:15px}
 
   .cases{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
   .case{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:40px;display:flex;flex-direction:column;min-height:400px;transition:transform .35s ease,border-color .35s}
@@ -124,10 +118,6 @@
   dt{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
   dd{margin:0;font-size:16px;line-height:1.55}
 
-  .caps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
-  .cap{padding:40px 36px 44px 0;border-bottom:1px solid var(--line)}
-  .cap:not(:last-child){border-right:1px solid var(--line)}
-  .cap:not(:first-child){padding-left:36px}
   .cap .mono{color:var(--faint)}
   .cap h3{font-family:var(--serif);font-weight:400;font-size:2rem;line-height:1.1;margin:18px 0 14px;letter-spacing:-.01em}
   .cap p{color:var(--muted);margin:0 0 24px;font-size:15px}
@@ -231,6 +221,19 @@
   .ach-list li:last-child{border:0;padding-bottom:0}
   .ach-list li::before{content:"";position:absolute;left:0;top:22px;width:12px;height:12px;border-radius:50%;border:2px solid var(--accent)}
   .ach-list li b{color:var(--ink);font-weight:500}
+  .numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .n,.cap{position:relative;overflow:hidden;background:var(--paper);border:1px solid var(--line);border-radius:16px;transition:transform .3s ease,border-color .3s,box-shadow .3s}
+  .n{padding:30px 30px 32px}
+  .n::before,.cap::before{content:"";position:absolute;left:0;top:0;height:3px;width:56px;background:linear-gradient(90deg,var(--accent),var(--volt));transition:width .45s ease}
+  .n:hover,.cap:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line));box-shadow:0 14px 34px rgba(11,122,79,.1)}
+  .n:hover::before,.cap:hover::before{width:100%}
+  .n,.cap{isolation:isolate}
+  .n::after{content:"";position:absolute;z-index:-1;pointer-events:none;right:-40px;bottom:-40px;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle,var(--soft),transparent 70%)}
+  .n b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(2.6rem,4.8vw,4.2rem);line-height:1;letter-spacing:-.03em}
+  .n span:not(.ic){display:block;margin-top:12px;color:var(--muted);font-size:15px}
+  .caps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .cap{padding:34px 32px 36px}
+  [data-theme="dark"] .n:hover,[data-theme="dark"] .cap:hover{box-shadow:0 14px 34px rgba(0,0,0,.4)}
   .ic{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--accent);flex:none}
   .ic svg{width:22px;height:22px}
   .ic.sm{width:28px;height:28px;border-radius:8px}
@@ -244,16 +247,10 @@
   .art{position:relative;isolation:isolate}
   .art::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:40px;right:-40px;width:min(560px,48vw);aspect-ratio:640/420;background:center/contain no-repeat;opacity:.17;-webkit-mask-image:linear-gradient(180deg,#000 45%,transparent 92%);mask-image:linear-gradient(180deg,#000 45%,transparent 92%)}
   [data-theme="dark"] .art::before,[data-theme="dark"] .art::after{opacity:.17;filter:brightness(2.2) saturate(.9)}
-  .art::after{content:"";position:absolute;z-index:-1;pointer-events:none;top:30px;left:-100px;width:min(400px,32vw);aspect-ratio:640/420;background:center/contain no-repeat;opacity:.14;transform:scaleX(-1);-webkit-mask-image:linear-gradient(90deg,#000 35%,transparent 95%);mask-image:linear-gradient(90deg,#000 35%,transparent 95%)}
-  .art-dashboard::after{background-image:url("bg/map.svg")}
-  .art-network::after{background-image:url("bg/charger.svg")}
-  .art-charger::after{background-image:url("bg/network.svg")}
-  .art-map::after{background-image:url("bg/dashboard.svg")}
+  .art::after{content:"";position:absolute;z-index:-1;pointer-events:none;top:-24px;left:-80px;width:min(260px,22vw);aspect-ratio:640/420;background:center/contain no-repeat;opacity:.14;transform:scaleX(-1);-webkit-mask-image:linear-gradient(90deg,#000 35%,transparent 95%);mask-image:linear-gradient(90deg,#000 35%,transparent 95%)}
   .art-contact::after{display:none}
-  .art-dashboard::before{background-image:url("bg/dashboard.svg")}
-  .art-network::before{background-image:url("bg/network.svg");top:20px}
-  .art-charger::before{background-image:url("bg/charger.svg");top:30px}
-  .art-map::before{background-image:url("bg/map.svg");top:10px}
+  .art::before{background-image:var(--r)}
+  .art::after{background-image:var(--l)}
   .art-contact::before{background-image:url("bg/charger.svg");top:auto;bottom:10px;right:-60px;transform:none;width:min(620px,55vw);opacity:.12;-webkit-mask-image:none;mask-image:none}
   [data-theme="dark"] .art-contact::before{opacity:.14}
   .profile{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:start;margin-top:-84px;padding:0 28px;position:relative;z-index:2}
@@ -300,7 +297,6 @@
     .sec-label{grid-template-columns:1fr;gap:14px}
     .case.feature{grid-template-columns:1fr;gap:32px}
     .caps{grid-template-columns:1fr}
-    .cap,.cap:not(:first-child){padding:32px 0}.cap:not(:last-child){border-right:0}
     .role summary{grid-template-columns:150px 1fr 32px;row-gap:4px}
     .role .co{grid-column:2;grid-row:2}
     .role .plus{grid-column:3;grid-row:1/3}
@@ -331,10 +327,9 @@
     .worked{flex-direction:column;align-items:flex-start}.marquee{width:100%}.track b{font-size:22px}.track li{padding:0 20px}
     section{padding-top:88px}
     .sec-label{margin-bottom:36px}
-    .numbers{grid-template-columns:1fr 1fr}
-    .n,.n:not(:nth-child(3n+1)){padding:26px 14px 26px 0;border-right:0}
-    .n:nth-child(odd){border-right:1px solid var(--line)}
-    .n:nth-child(even){padding-left:16px}
+    .numbers{grid-template-columns:1fr 1fr;gap:12px}
+    .n{padding:20px 18px 22px}
+    .cap{padding:26px 22px}
     .cases{grid-template-columns:1fr}
     .case{padding:28px;min-height:0}
     .case-meta{margin-bottom:28px}
@@ -414,7 +409,7 @@
       </div>
     </div>
 
-    <section id="impact" class="art art-dashboard">
+    <section id="impact" class="art" style="--r:url(bg/dashboard.svg);--l:url(bg/gauge.svg)">
       <div class="sec-label reveal">
         <span class="mono">01 / Impact</span>
         <h2>Results from four years <em>on live charging networks.</em></h2>
@@ -429,7 +424,7 @@
       </div>
     </section>
 
-    <section id="work" class="art art-network">
+    <section id="work" class="art" style="--r:url(bg/network.svg);--l:url(bg/ocpi.svg)">
       <div class="sec-label reveal">
         <span class="mono">02 / Selected work</span>
         <h2>Case studies <em>in roaming, data quality and automation.</em></h2>
@@ -493,7 +488,7 @@
       </div>
     </section>
 
-    <section id="projects">
+    <section id="projects" class="art" style="--r:url(bg/solar.svg);--l:url(bg/idea.svg)">
       <div class="sec-label reveal">
         <span class="mono">03 / Projects</span>
         <h2>Research &amp; engineering projects <em>from university and beyond.</em></h2>
@@ -558,7 +553,7 @@
       </details>
     </section>
 
-    <section id="services" class="art art-charger">
+    <section id="services" class="art" style="--r:url(bg/charger.svg);--l:url(bg/plug.svg)">
       <div class="sec-label reveal">
         <span class="mono">04 / Expertise</span>
         <h2>What I bring <em>to an EV charging team.</em></h2>
@@ -589,7 +584,7 @@
       </div>
     </section>
 
-    <section id="experience" class="art art-map">
+    <section id="experience" class="art" style="--r:url(bg/map.svg);--l:url(bg/timeline.svg)">
       <div class="sec-label reveal">
         <span class="mono">05 / Experience</span>
         <h2>Career <em>so far.</em></h2>
@@ -645,7 +640,7 @@
       </div>
     </section>
 
-    <section id="education">
+    <section id="education" class="art" style="--r:url(bg/university.svg);--l:url(bg/battery.svg)">
       <div class="sec-label reveal">
         <span class="mono">06 / Education</span>
         <h2>Engineering roots, <em>sustainable mobility focus.</em></h2>
@@ -680,7 +675,7 @@
       </div>
     </section>
 
-    <section id="credentials">
+    <section id="credentials" class="art" style="--r:url(bg/certificate.svg);--l:url(bg/phone.svg)">
       <div class="sec-label reveal">
         <span class="mono">07 / Credentials</span>
         <h2>20 certifications <em>&amp; other achievements.</em></h2>
@@ -709,7 +704,7 @@
       </div>
     </section>
 
-    <div class="contact art art-contact" id="contact">
+    <div class="contact art art-contact" id="contact" style="--r:url(bg/wallbox.svg)">
       <div class="contact-grid">
         <div class="contact-intro reveal">
           <span class="mono">08 / Contact</span>
