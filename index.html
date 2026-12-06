@@ -279,6 +279,16 @@
   .pcard.feature h3{font-size:1.9rem}
   .pcard p{color:var(--muted);margin:0 0 18px;font-size:15px}
   .pcard .kind{margin-top:auto;align-self:flex-start}
+  .lang{align-items:center}
+  .lang .native{display:block;font-size:13px;color:var(--accent);margin-top:2px;font-family:"Nirmala UI","Noto Sans Tamil","Noto Sans Devanagari","Noto Sans Kannada",var(--sans)}
+  .lvl{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+  .lvl span:first-child{color:var(--muted);font-size:14px}
+  .pips{display:flex;gap:4px}
+  .pips i{width:14px;height:5px;border-radius:3px;background:var(--line)}
+  .pips i.on{background:var(--accent)}
+  .lang-card .lang{position:relative}
+  .lang-card.edu-sky::after{left:auto;bottom:auto;top:14px;right:10px;width:62%;height:auto;aspect-ratio:640/300;background-size:contain;background-position:right top;opacity:.2;-webkit-mask-image:none;mask-image:none}
+  [data-theme="dark"] .lang-card.edu-sky::after{opacity:.26}
   .edu-sky{position:relative;overflow:hidden;isolation:isolate}
   .edu-sky::after{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:0;height:46%;background:var(--sky) center bottom/100% auto no-repeat;opacity:.16;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,transparent,#000 45%);mask-image:linear-gradient(180deg,transparent,#000 45%)}
   [data-theme="dark"] .edu-sky::after{opacity:.22;filter:brightness(2.2)}
@@ -733,14 +743,15 @@
           <ul class="courses"><li>Project management</li><li>Industrial engineering</li></ul>
           <div class="grade"><span>CGPA</span><b>7.41</b></div>
         </div>
-        <div class="edu">
+        <div class="edu edu-sky lang-card" style="--sky:url(bg/languages.svg)">
           <span class="ic"><svg><use href="#i-globe"/></svg></span>
           <span class="mono">Languages</span>
           <div style="margin-top:8px">
-            <div class="lang"><b>English</b><span>Bilingual</span></div>
-            <div class="lang"><b>Tamil</b><span>Native</span></div>
-            <div class="lang"><b>German</b><span>A2, improving</span></div>
-            <div class="lang"><b>Sanskrit</b><span>Intermediate</span></div>
+            <div class="lang"><div><b>English</b></div><div class="lvl"><span>Bilingual</span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div></div>
+            <div class="lang"><div><b>Tamil</b><small class="native" lang="ta">தமிழ்</small></div><div class="lvl"><span>Native</span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div></div>
+            <div class="lang"><div><b>German</b><small class="native" lang="de">Deutsch</small></div><div class="lvl"><span>A2, improving</span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></div></div>
+            <div class="lang"><div><b>Sanskrit</b><small class="native" lang="sa">संस्कृतम्</small></div><div class="lvl"><span>Intermediate</span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div></div>
+            <div class="lang"><div><b>Kannada</b><small class="native" lang="kn">ಕನ್ನಡ</small></div><div class="lvl"><span>Basic</span><span class="pips" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></div></div>
           </div>
         </div>
       </div>

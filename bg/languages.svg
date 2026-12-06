@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" fill="none" stroke="#0b7a4f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 80a24 24 0 0 1 24-24h120a24 24 0 0 1 24 24v50a24 24 0 0 1-24 24H96l-30 26v-26a24 24 0 0 1-26-24z"/>
+<path d="M250 130a24 24 0 0 1 24-24h110a24 24 0 0 1 24 24v46a24 24 0 0 1-24 24h-14v28l-30-28h-66a24 24 0 0 1-24-24z"/>
+<path d="M450 60a24 24 0 0 1 24-24h110a24 24 0 0 1 24 24v50a24 24 0 0 1-24 24h-70l-30 26v-26a24 24 0 0 1-34-24z"/>
+<path d="M90 210a20 20 0 0 1 20-20h80a20 20 0 0 1 20 20v36a20 20 0 0 1-20 20h-50l-24 20v-20a20 20 0 0 1-26-20z"/>
+<path d="M470 210a20 20 0 0 1 20-20h90a20 20 0 0 1 20 20v36a20 20 0 0 1-20 20h-14v22l-26-22h-70a20 20 0 0 1-20-20z"/>
+<g fill="#0b7a4f" stroke="none" font-family="Nirmala UI,Noto Sans Tamil,Noto Sans Devanagari,Noto Sans Kannada,Tamil Sangam MN,Kannada Sangam MN,Devanagari Sangam MN,sans-serif" font-size="48" text-anchor="middle" dominant-baseline="central">
+<text x="124" y="104">Aa</text><text x="329" y="152">அ</text><text x="529" y="84">ಕ</text><text x="150" y="226" font-size="38">अ</text><text x="535" y="226" font-size="38">Ä</text>
+</g>
+</svg>
