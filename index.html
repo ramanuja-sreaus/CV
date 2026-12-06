@@ -306,11 +306,13 @@
   .sep{color:var(--faint);margin:0 2px}
   .charge{display:inline-flex;align-items:center;gap:6px;color:var(--accent)}
   .plug-ic{width:16px;height:16px;flex:none}
-  .batt{position:relative;width:38px;height:17px;border:1.6px solid currentColor;border-radius:4px;padding:2px;display:inline-flex;margin-right:6px}
-  .batt::after{content:"";position:absolute;right:-5px;top:4.5px;width:3px;height:5px;border-radius:0 2px 2px 0;background:currentColor}
-  .batt i{display:block;height:100%;width:0;border-radius:2px;background:var(--volt) repeating-linear-gradient(115deg,rgba(255,255,255,.55) 0 3px,transparent 3px 7px);background-size:14px 100%;transition:width 1.6s cubic-bezier(.2,.7,.2,1) .4s;animation:flow .9s linear infinite}
-  .batt .bolt{position:absolute;left:50%;top:50%;width:11px;height:11px;transform:translate(-50%,-50%);fill:var(--ink);stroke:var(--bg);stroke-width:1.5;paint-order:stroke;animation:boltPulse 1.6s ease-in-out infinite}
-  @keyframes flow{to{background-position:14px 0}}
+  .car{width:50px;height:22px;flex:none;overflow:visible;margin-right:4px}
+  .car-line{fill:none;stroke:currentColor;stroke-width:1.4;stroke-linejoin:round}
+  .wheel{fill:var(--bg);stroke:currentColor;stroke-width:1.4}
+  .car-fill{transform-box:fill-box;transform-origin:left center;transform:scaleX(0);transition:transform 1.8s cubic-bezier(.2,.7,.2,1) .4s}
+  .car-flow{animation:carFlow .8s linear infinite}
+  @keyframes carFlow{to{transform:translateX(6px)}}
+  .car .bolt{fill:var(--ink);stroke:var(--bg);stroke-width:1;paint-order:stroke;animation:boltPulse 1.6s ease-in-out infinite}
   @keyframes boltPulse{0%,100%{opacity:1}50%{opacity:.35}}
   .ctxt{letter-spacing:.06em}
   .ctxt b{font-weight:600;color:var(--ink)}
@@ -350,7 +352,7 @@
   .sent-note{background:var(--soft);color:var(--accent);border-radius:8px;padding:12px 14px;font-size:15px;font-weight:500}
   .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
   .reveal.in{opacity:1;transform:none}
-  @media (prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto}.track li[aria-hidden]{display:none}.cover-img{animation:none;transform:none}.reveal{opacity:1;transform:none;transition:none}.status::before,.batt i,.batt .bolt,.dots i{animation:none!important}.batt i{transition:none}html{scroll-behavior:auto}}
+  @media (prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto}.track li[aria-hidden]{display:none}.cover-img{animation:none;transform:none}.reveal{opacity:1;transform:none;transition:none}.status::before,.car-flow,.car .bolt,.dots i{animation:none!important}.car-fill{transition:none}html{scroll-behavior:auto}}
 
   @media (max-width:1000px){
     .hero-grid{grid-template-columns:1fr 240px;gap:40px}
@@ -455,7 +457,14 @@
       <div class="who">
         <h1 class="name">Ramanuja Sreaus&nbsp;R&nbsp;S</h1>
         <p class="title">EV Charging Roaming &amp; Platform Operations</p>
-        <p class="city mono"><svg class="landmark" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4.5h6M14 4.5l.6-2.2h2.8l.6 2.2"/><path d="M3 9.5l2-5h22l2 5z"/><path d="M2.5 9.5h27M3.5 11.5h25"/><path d="M5 11.5v9M8.8 11.5v9M12.6 11.5v9M19.4 11.5v9M23.2 11.5v9M27 11.5v9"/><path d="M1.5 21h29"/></svg>Berlin, Germany<span class="sep">·</span><span class="charge" aria-label="29 percent, charging"><svg class="plug-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2v4M15 2v4M6 6h12v4a6 6 0 0 1-12 0z"/><path d="M12 16v3a3 3 0 0 0 3 3h3"/></svg><span class="batt" aria-hidden="true"><i id="battFill"></i><svg class="bolt" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12z"/></svg></span><span class="ctxt"><b><span id="ageNum">29</span>%</b> charging<span class="dots"><i>.</i><i>.</i><i>.</i></span></span></span></p>
+        <p class="city mono"><svg class="landmark" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4.5h6M14 4.5l.6-2.2h2.8l.6 2.2"/><path d="M3 9.5l2-5h22l2 5z"/><path d="M2.5 9.5h27M3.5 11.5h25"/><path d="M5 11.5v9M8.8 11.5v9M12.6 11.5v9M19.4 11.5v9M23.2 11.5v9M27 11.5v9"/><path d="M1.5 21h29"/></svg>Berlin, Germany<span class="sep">·</span><span class="charge" aria-label="29 percent, charging"><svg class="plug-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2v4M15 2v4M6 6h12v4a6 6 0 0 1-12 0z"/><path d="M12 16v3a3 3 0 0 0 3 3h3"/></svg><svg class="car" viewBox="0 0 50 22" aria-hidden="true">
+<defs><clipPath id="carClip"><path d="M3 15.5V12.4c0-1.4.9-2.4 2.3-2.7l7.2-1.5 4.6-4.3c1-.9 2.2-1.4 3.6-1.4h10.1c1.5 0 2.9.6 3.9 1.7l3.9 4.1 4.4.9c1.6.3 2.6 1.5 2.6 3.1v3.2z"/></clipPath>
+<pattern id="carStripes" width="6" height="22" patternUnits="userSpaceOnUse" patternTransform="skewX(-25)"><rect width="2.6" height="22" fill="rgba(255,255,255,.55)"/></pattern></defs>
+<g clip-path="url(#carClip)"><g class="car-fill" id="carFill"><rect width="50" height="22" fill="var(--volt)"/><rect class="car-flow" x="-12" width="74" height="22" fill="url(#carStripes)"/></g></g>
+<path class="car-line" d="M3 15.5V12.4c0-1.4.9-2.4 2.3-2.7l7.2-1.5 4.6-4.3c1-.9 2.2-1.4 3.6-1.4h10.1c1.5 0 2.9.6 3.9 1.7l3.9 4.1 4.4.9c1.6.3 2.6 1.5 2.6 3.1v3.2z"/><path class="car-line" d="M17.5 8.2l3.4-3.3c.5-.5 1.1-.7 1.8-.7h8.6c.7 0 1.4.3 1.9.8l3 3.2z"/><path class="car-line" d="M27 4.3v3.9"/>
+<circle class="wheel" cx="13" cy="16.4" r="3.4"/><circle class="wheel" cx="37.5" cy="16.4" r="3.4"/>
+<path class="bolt" d="M27.6 9.6l-3.6 4.6h2.6l-.9 3.4 3.7-4.8h-2.6z"/>
+</svg><span class="ctxt"><b><span id="ageNum">29</span>%</b> charging<span class="dots"><i>.</i><i>.</i><i>.</i></span></span></span></p>
       </div>
       <div class="hero-cta">
         <a class="pill solid" href="#work">See selected work ↓</a>
@@ -805,7 +814,7 @@
     });
     document.getElementById('yr').textContent=new Date().getFullYear();
     (function(){var n=new Date(),a=n.getFullYear()-1997-(n.getMonth()<9?1:0);a=Math.max(0,Math.min(100,a));
-      var e=document.getElementById('ageNum'),f=document.getElementById('battFill');if(e){e.textContent=a;var c=document.querySelector('.charge');if(c)c.setAttribute('aria-label',a+' percent, charging');}if(f)requestAnimationFrame(function(){requestAnimationFrame(function(){f.style.width=a+'%';});});})();
+      var e=document.getElementById('ageNum'),f=document.getElementById('carFill');if(e){e.textContent=a;var c=document.querySelector('.charge');if(c)c.setAttribute('aria-label',a+' percent, charging');}if(f)requestAnimationFrame(function(){requestAnimationFrame(function(){f.style.transform='scaleX('+(a/100)+')';});});})();
     if(/[?&]sent=1/.test(location.search)){var n=document.getElementById('sentNote');if(n)n.hidden=false;}
     var f=document.getElementById('contactForm');
     if(f&&window.fetch){f.addEventListener('submit',function(e){
