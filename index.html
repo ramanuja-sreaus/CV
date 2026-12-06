@@ -14,7 +14,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://ramanuja-sreaus.github.io/CV/">
-<meta name="theme-color" content="#f4f3ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d0f0e" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="icon-512.png">
@@ -27,12 +27,12 @@
 </script>
 <style>
   :root{
-    --bg:#f4f3ef; --paper:#fbfaf7; --ink:#111413; --muted:#646b67; --faint:#9aa09c;
-    --line:#dedcd5; --accent:#0b7a4f; --volt:#2ee59d; --soft:rgba(11,122,79,.08);
+    --bg:#f7f6f2; --paper:#fdfcfa; --ink:#111413; --muted:#454b48; --faint:#6b726e;
+    --line:#dedcd5; --accent:#0b7a4f; --volt:#2ee59d; --soft:rgba(11,122,79,.09);
     --serif:"Instrument Serif",Georgia,serif; --sans:Inter,system-ui,-apple-system,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
   }
   [data-theme="dark"]{
-    --bg:#0d0f0e; --paper:#141716; --ink:#ecefec; --muted:#9ba49f; --faint:#5f6763;
+    --bg:#0d0f0e; --paper:#141716; --ink:#ecefec; --muted:#b8c0bb; --faint:#8a938e;
     --line:#252a28; --accent:#2ee59d; --soft:rgba(46,229,157,.08);
   }
   *{box-sizing:border-box}
@@ -72,7 +72,7 @@
   .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,7.4vw,6.6rem);line-height:.98;letter-spacing:-.025em;margin:0;max-width:1100px}
   .hero h1 em{color:var(--accent)}
   .h1-name{display:block}
-  .hero-intro,.case p,.proj p,.cap p,dd,.edu p,.earlier-list span:last-child,.role li,.ach-list li,.sec-label + p{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+  .hero-intro,.case p,.proj p,dd,.earlier-list span:last-child,.role li,.ach-list li{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
   .hero-grid{display:grid;grid-template-columns:1fr 300px;gap:64px;align-items:center;margin-top:56px}
   .hero-intro{font-size:clamp(1.08rem,1.5vw,1.25rem);line-height:1.6;color:var(--muted);max-width:640px;margin:0 0 36px}
   .hero-intro strong{color:var(--ink);font-weight:500}
@@ -231,6 +231,16 @@
   .ach-list li:last-child{border:0;padding-bottom:0}
   .ach-list li::before{content:"";position:absolute;left:0;top:22px;width:12px;height:12px;border-radius:50%;border:2px solid var(--accent)}
   .ach-list li b{color:var(--ink);font-weight:500}
+  .ic{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--accent);flex:none}
+  .ic svg{width:22px;height:22px}
+  .ic.sm{width:28px;height:28px;border-radius:8px}
+  .ic.sm svg{width:16px;height:16px}
+  .n span.ic{display:grid;margin:0 0 18px;color:var(--accent);font-size:0}
+  .cm,.ch{display:inline-flex;align-items:center;gap:10px}
+  .case.feature .ic{background:rgba(46,229,157,.14);color:var(--volt)}
+  .cap .ic{margin-bottom:2px}
+  .edu .ic{margin-bottom:16px}
+  .edu .ic + .mono{display:block}
   .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
   .reveal.in{opacity:1;transform:none}
   @media (prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto}.track li[aria-hidden]{display:none}.cover-img{animation:none;transform:none}.reveal{opacity:1;transform:none;transition:none}.status::before{animation:none}html{scroll-behavior:auto}}
@@ -294,6 +304,7 @@
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-plug" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v5M15 2v5M6 7h12v4a6 6 0 0 1-12 0z"/><path d="M12 17v5"/></symbol><symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h14l-3.5-3.5M20 16H6l3.5 3.5"/></symbol><symbol id="i-receipt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h12v19l-3-2-3 2-3-2-3 2z"/><path d="M9 7.5h6M9 11.5h6M9 15.5h3.5"/></symbol><symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.6-3.4 8-8 9-4.6-1-8-4.4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol><symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></symbol><symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3l1.8 4.9L17.7 9.7l-4.9 1.8L11 16.4l-1.8-4.9-4.9-1.8 4.9-1.8z"/><path d="M18.5 14.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></symbol><symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5s7-6.1 7-11.5a7 7 0 1 0-14 0c0 5.4 7 11.5 7 11.5z"/><circle cx="12" cy="10" r="2.6"/></symbol><symbol id="i-network" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2.4"/><circle cx="19" cy="5.5" r="2.4"/><circle cx="19" cy="18.5" r="2.4"/><path d="M7.2 11l9.6-4.4M7.2 13l9.6 4.4"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M8.5 12.5l2.3 2.3 4.7-5"/></symbol><symbol id="i-terminal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M7 9.5l3 2.5-3 2.5M12.5 15h4.5"/></symbol><symbol id="i-rocket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19l3.5-1 9-9a3.5 3.5 0 0 0-5-5l-9 9z"/><path d="M14 6l4 4M5 19l-1 1"/></symbol><symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.5L4.5 13.5h6.5l-1 8 8.5-11h-6.5z"/></symbol><symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4M4 20h16"/><path d="M8 15l3.5-4 3 2.5L19 8"/></symbol><symbol id="i-chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9.5 9.5h5v5h-5zM9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/></symbol><symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M21.5 12h-3M5.5 12h-3M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1M18.7 18.7l-2.1-2.1M7.4 7.4L5.3 5.3"/></symbol><symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5L12 4.5l10 5-10 5z"/><path d="M6 11.5v4.5c3.3 2.3 8.7 2.3 12 0v-4.5M22 9.5v5"/></symbol><symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></symbol><symbol id="i-clipboard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4V2.8h6V4M8.5 10h7M8.5 14h7M8.5 18h4"/></symbol><symbol id="i-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3.5h8v5a4 4 0 0 1-8 0z"/><path d="M8 5.5H4.5a3 3 0 0 0 3.5 4M16 5.5h3.5a3 3 0 0 1-3.5 4M12 12.5v4M8.5 20.5h7M9.5 16.5h5v4h-5z"/></symbol></defs></svg>
 
 <header class="nav" id="nav">
   <div class="wrap">
@@ -354,12 +365,12 @@
         <h2>Results from four years <em>on live charging networks.</em></h2>
       </div>
       <div class="numbers reveal">
-        <div class="n"><b>20+</b><span>CPOs and eMSPs onboarded, all fully live</span></div>
-        <div class="n"><b>15+</b><span>technical migrations and integrations led</span></div>
-        <div class="n"><b>200+</b><span>invoices reconciled across CPOs, eMSPs and hubs</span></div>
-        <div class="n"><b>€23K</b><span>recovered in an OCPI dispute</span></div>
-        <div class="n"><b>+14.3%</b><span>price accuracy after a POI data rebuild</span></div>
-        <div class="n"><b>66%</b><span>task time saved with an AI agent</span></div>
+        <div class="n"><span class="ic"><svg><use href="#i-plug"/></svg></span><b>20+</b><span>CPOs and eMSPs onboarded, all fully live</span></div>
+        <div class="n"><span class="ic"><svg><use href="#i-swap"/></svg></span><b>15+</b><span>technical migrations and integrations led</span></div>
+        <div class="n"><span class="ic"><svg><use href="#i-receipt"/></svg></span><b>200+</b><span>invoices reconciled across CPOs, eMSPs and hubs</span></div>
+        <div class="n"><span class="ic"><svg><use href="#i-shield"/></svg></span><b>€23K</b><span>recovered in an OCPI dispute</span></div>
+        <div class="n"><span class="ic"><svg><use href="#i-target"/></svg></span><b>+14.3%</b><span>price accuracy after a POI data rebuild</span></div>
+        <div class="n"><span class="ic"><svg><use href="#i-spark"/></svg></span><b>66%</b><span>task time saved with an AI agent</span></div>
       </div>
     </section>
 
@@ -371,7 +382,7 @@
       <div class="cases">
         <article class="case feature reveal">
           <div style="display:flex;flex-direction:column">
-            <div class="case-meta mono"><span>Standards · Dispute</span><span>OCPI</span></div>
+            <div class="case-meta mono"><span class="cm"><span class="ic sm"><svg><use href="#i-shield"/></svg></span>Standards · Dispute</span><span>OCPI</span></div>
             <h3>Recovering €23K by holding a partner to the OCPI standard</h3>
             <p>A roaming dispute came down to how the protocol had been implemented, so the documentation became the evidence.</p>
             <div class="metric">€23K<small>won in the dispute</small></div>
@@ -384,42 +395,42 @@
         </article>
 
         <article class="case reveal">
-          <div class="case-meta mono"><span>Plugsurfing</span><span>Data quality</span></div>
+          <div class="case-meta mono"><span class="cm"><span class="ic sm"><svg><use href="#i-pin"/></svg></span>Plugsurfing</span><span>Data quality</span></div>
           <h3>POI data optimisation</h3>
           <p>Cleaned outdated POI data and repulled it in full with CPOs and cross-functional teams, across the 5+ CPOs whose tariffs and POI data I managed.</p>
           <div class="metric">+14.3%<small>price accuracy, and €8K of CDRs reprocessed</small></div>
         </article>
 
         <article class="case reveal">
-          <div class="case-meta mono"><span>Plugsurfing</span><span>AI &amp; automation</span></div>
+          <div class="case-meta mono"><span class="cm"><span class="ic sm"><svg><use href="#i-spark"/></svg></span>Plugsurfing</span><span>AI &amp; automation</span></div>
           <h3>AI agents for tariffs and partner data</h3>
           <p>Built Microsoft Copilot agents that simplify complex CPO tariffs and automate partner data processing. The framework was adopted across the team.</p>
           <div class="metric">66%<small>one task cut from 1 hour to 20 minutes</small></div>
         </article>
 
         <article class="case reveal">
-          <div class="case-meta mono"><span>Monta</span><span>Partner onboarding</span></div>
+          <div class="case-meta mono"><span class="cm"><span class="ic sm"><svg><use href="#i-network"/></svg></span>Monta</span><span>Partner onboarding</span></div>
           <h3>Scaling the roaming network</h3>
           <p>Onboarded new CPOs and eMSPs and led technical migration and integration programs: scoped requirements, coordinated engineering and operations, and launched with minimal disruption to live networks.</p>
           <div class="metric">20+ · 15+<small>partners live · migrations and integrations led</small></div>
         </article>
 
         <article class="case reveal">
-          <div class="case-meta mono"><span>Digital Charging Solutions</span><span>Billing quality</span></div>
+          <div class="case-meta mono"><span class="cm"><span class="ic sm"><svg><use href="#i-check"/></svg></span>Digital Charging Solutions</span><span>Billing quality</span></div>
           <h3>CDR validation &amp; CPO performance</h3>
           <p>Found faulty sub-2-minute sessions that CPOs invoiced with high kWh consumption, worked with CPOs to remove them from invoices, and introduced monthly KPI quality scores per CPO.</p>
           <div class="metric">Monthly<small>quality score per CPO; several CPOs stopped invoicing faulty sessions</small></div>
         </article>
 
         <article class="case reveal">
-          <div class="case-meta mono"><span>Plugsurfing</span><span>Product</span></div>
+          <div class="case-meta mono"><span class="cm"><span class="ic sm"><svg><use href="#i-terminal"/></svg></span>Plugsurfing</span><span>Product</span></div>
           <h3>Roaming logs in the platform</h3>
           <p>Planned and delivered a front-end feature, tracked in Jira, that made roaming logs visible directly in the platform, so the team no longer had to wait for engineering support to see them.</p>
           <div class="metric">Self-serve<small>roaming logs for the operations team</small></div>
         </article>
 
         <article class="case reveal">
-          <div class="case-meta mono"><span>Zalando · 2022</span><span>TTM &amp; operational excellence</span></div>
+          <div class="case-meta mono"><span class="cm"><span class="ic sm"><svg><use href="#i-rocket"/></svg></span>Zalando · 2022</span><span>TTM &amp; operational excellence</span></div>
           <h3>Faster time to market for partners</h3>
           <p>Defined clear operational quality requirements early in partner education, so 10+ partners got their key assortments online and reached live operations faster without compromising quality.</p>
           <div class="metric">17–25 days<small>to go live, down from 25–30</small></div>
@@ -499,19 +510,19 @@
       </div>
       <div class="caps reveal">
         <div class="cap">
-          <span class="mono">A</span>
+          <span class="ic"><svg><use href="#i-bolt"/></svg></span>
           <h3>Roaming &amp; integrations</h3>
           <p>CPO and eMSP onboarding and migrations, protocol-level troubleshooting, and settlement across hubs.</p>
           <div class="tags"><span>OCPI</span><span>OCPP</span><span>OICP</span><span>CPO / eMSP onboarding</span><span>Migrations</span><span>Roaming settlement</span></div>
         </div>
         <div class="cap">
-          <span class="mono">B</span>
+          <span class="ic"><svg><use href="#i-chart"/></svg></span>
           <h3>Billing &amp; data quality</h3>
           <p>Getting prices, locations and invoices right, and measuring partners so they stay right.</p>
           <div class="tags"><span>CDR processing</span><span>Tariff configuration</span><span>Invoice reconciliation</span><span>POI data quality</span><span>KPI design</span><span>Fraud prevention</span></div>
         </div>
         <div class="cap">
-          <span class="mono">C</span>
+          <span class="ic"><svg><use href="#i-chip"/></svg></span>
           <h3>AI &amp; tooling</h3>
           <p>AI agents and workflow automation on top of the everyday operations stack.</p>
           <div class="tags"><span>Claude</span><span>Microsoft Copilot</span><span>AI agents</span><span>SQL</span><span>Python</span><span>R</span><span>HTML</span><span>Grafana</span><span>Power BI</span><span>Tableau</span><span>Jira</span><span>Confluence</span><span>Asana</span><span>Salesforce</span><span>Zendesk</span><span>REST APIs</span><span>Postman</span><span>MS Office</span><span>Agile / Scrum</span></div>
@@ -586,6 +597,7 @@
       </div>
       <div class="edu-grid reveal">
         <div class="edu">
+          <span class="ic"><svg><use href="#i-cap"/></svg></span>
           <span class="mono">2020 – 2023</span>
           <h3>M.E. Sustainable Technology Management, Mobility &amp; Automotive Industry</h3>
           <p>SRH Berlin University of Applied Sciences</p>
@@ -593,6 +605,7 @@
           <div class="grade"><span>GPA</span><b>1.9</b></div>
         </div>
         <div class="edu">
+          <span class="ic"><svg><use href="#i-cap"/></svg></span>
           <span class="mono">2015 – 2019</span>
           <h3>B.Tech. Mechanical Engineering</h3>
           <p>Vel Tech Rangarajan Dr. Sagunthala R&amp;D Institute of Science and Technology, Chennai</p>
@@ -600,6 +613,7 @@
           <div class="grade"><span>CGPA</span><b>7.41</b></div>
         </div>
         <div class="edu">
+          <span class="ic"><svg><use href="#i-globe"/></svg></span>
           <span class="mono">Languages</span>
           <div style="margin-top:8px">
             <div class="lang"><b>English</b><span>Bilingual</span></div>
@@ -618,20 +632,20 @@
       </div>
       <div class="cert-grid reveal">
         <div class="panel">
-          <div class="cert-head"><span class="mono">AI, data &amp; digital</span><span class="mono">8</span></div>
+          <div class="cert-head"><span class="mono ch"><span class="ic sm"><svg><use href="#i-chip"/></svg></span>AI, data &amp; digital</span><span class="mono">8</span></div>
           <ol class="cert-list"><li><div>The Complete Claude Code &amp; Claude Cowork Masterclass<small>Udemy · Jun 2026</small></div></li><li><div>Foundations of Prompt Engineering<small>Amazon Web Services · Mar 2025</small></div></li><li><div>Building a Generative AI-Ready Organization<small>Amazon Web Services · Dec 2024</small></div></li><li><div>Planning a Generative AI Project<small>Amazon Web Services · Dec 2024</small></div></li><li><div>Introduction to Generative AI: Art of the Possible<small>Amazon Web Services · Dec 2024</small></div></li><li><div>Salesforce Essential Training<small>LinkedIn Learning · Jul 2024</small></div></li><li><div>API and Web Service Introduction<small>Udemy · Nov 2022</small></div></li><li><div>The Complete SQL Bootcamp 2022: Go from Zero to Hero<small>Udemy · Jun 2022</small></div></li></ol>
         </div>
         <div class="panel">
-          <div class="cert-head"><span class="mono">Operations, quality &amp; compliance</span><span class="mono">5</span></div>
+          <div class="cert-head"><span class="mono ch"><span class="ic sm"><svg><use href="#i-clipboard"/></svg></span>Operations, quality &amp; compliance</span><span class="mono">5</span></div>
           <ol class="cert-list"><li><div>General Data Protection Regulation (GDPR) Training<small>Monta · Apr 2026</small></div></li><li><div>Accredited Lean Six Sigma Green Belt<small>Udemy · Jul 2023</small></div></li><li><div>Operations Management A-Z: Business Processes and Systems<small>Udemy · Apr 2023</small></div></li><li><div>Scrum Master PSM 1: Scrum Master Certification, Agile 2022<small>Udemy · Dec 2022</small></div></li><li><div>Lean Six Sigma Yellow Belt Certification<small>Udemy · May 2022</small></div></li></ol>
         </div>
         <div class="panel">
-          <div class="cert-head"><span class="mono">Engineering &amp; manufacturing</span><span class="mono">7</span></div>
+          <div class="cert-head"><span class="mono ch"><span class="ic sm"><svg><use href="#i-gear"/></svg></span>Engineering &amp; manufacturing</span><span class="mono">7</span></div>
           <ol class="cert-list"><li><div>Siemens Mechatronic Systems Certification Program, Level 2<small>Siemens · Aug 2021</small></div></li><li><div>Siemens Mechatronic Systems Certification Program, Level 1<small>Siemens · Jul 2021</small></div></li><li><div>Master Diploma in Product Design and Analysis<small>CADD Centre Training Services · Jul 2018</small></div></li><li><div>Lean Manufacturing<small>Vel Tech University</small></div></li><li><div>Smart Manufacturing</div></li><li><div>Introduction to Micromachining<small>Indian Institute of Technology Madras</small></div></li><li><div>Air Brake System<small>WABCO</small></div></li></ol>
         </div>
       </div>
       <div class="panel ach-panel reveal">
-          <span class="mono">Other achievements</span>
+          <span class="mono ch"><span class="ic sm"><svg><use href="#i-trophy"/></svg></span>Other achievements</span>
           <ul class="ach-list">
             <li>Identified <b>two root causes</b> of unsuccessful CDR deliveries, enabling targeted process improvements.</li>
             <li>Introduced <b>CDR quality scoring</b> for two top-tier CPOs.</li>
