@@ -88,15 +88,12 @@
   .worked .mono{color:var(--faint);white-space:nowrap;flex:none}
   .marquee{flex:1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
   .track{list-style:none;margin:0;padding:0;display:flex;width:max-content;animation:marquee 32s linear infinite}
-  .marquee:hover .track{animation-play-state:paused}
+  .marquee:hover .track,.marquee:focus-within .track,.marquee:active .track{animation-play-state:paused}
+  .track,.track b{user-select:text;-webkit-user-select:text;cursor:text}
   .track li{display:flex;align-items:center;gap:10px;padding:0 40px;white-space:nowrap;position:relative}
   .track li::after{content:"";position:absolute;right:-3px;top:50%;width:6px;height:6px;border-radius:50%;background:var(--accent);opacity:.5}
   .track b{font-family:var(--serif);font-weight:400;font-size:28px;color:var(--ink);letter-spacing:-.01em;line-height:1.2}
   .track small{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
-  .track .logo-img{height:26px;width:auto;align-self:center;display:block}
-  .track .logo-img.tall{height:44px}
-  [data-theme="dark"] .track .logo-img{filter:brightness(0) invert(1);opacity:.9}
-  .track li:has(.logo-img){align-items:center}
   @keyframes marquee{to{transform:translateX(-50%)}}
 
   section{padding:120px 0 0}
@@ -266,7 +263,7 @@
     .portrait{max-width:260px;order:-1}
     .portrait figcaption{font-size:11px;letter-spacing:.05em;gap:10px}
     .worked{gap:14px}
-    .worked{flex-direction:column;align-items:flex-start}.marquee{width:100%}.track b{font-size:22px}.track .logo-img{height:21px}.track .logo-img.tall{height:36px}.track li{padding:0 20px}
+    .worked{flex-direction:column;align-items:flex-start}.marquee{width:100%}.track b{font-size:22px}.track li{padding:0 20px}
     section{padding-top:88px}
     .sec-label{margin-bottom:36px}
     .numbers{grid-template-columns:1fr 1fr}
@@ -346,8 +343,8 @@
 
     <div class="worked">
       <span class="mono">Experience at</span>
-      <div class="marquee" aria-label="Companies: Zalando, Paua, Digital Charging Solutions, Plugsurfing, Monta">
-        <ul class="track"><li><img class="logo-img" src="logo-zalando.png" alt="Zalando" width="491" height="94"></li><li><img class="logo-img" src="logo-paua.png" alt="Paua" width="388" height="72"></li><li><img class="logo-img tall" src="logo-dcs.png" alt="Digital Charging Solutions" width="376" height="172"></li><li><img class="logo-img" src="logo-plugsurfing.png" alt="Plugsurfing" width="172" height="24"></li><li><img class="logo-img" src="logo-monta.png" alt="Monta" width="310" height="59"></li><li aria-hidden="true"><img class="logo-img" src="logo-zalando.png" alt="Zalando" width="491" height="94"></li><li aria-hidden="true"><img class="logo-img" src="logo-paua.png" alt="Paua" width="388" height="72"></li><li aria-hidden="true"><img class="logo-img tall" src="logo-dcs.png" alt="Digital Charging Solutions" width="376" height="172"></li><li aria-hidden="true"><img class="logo-img" src="logo-plugsurfing.png" alt="Plugsurfing" width="172" height="24"></li><li aria-hidden="true"><img class="logo-img" src="logo-monta.png" alt="Monta" width="310" height="59"></li></ul>
+      <div class="marquee" tabindex="0" aria-label="Companies: Zalando, Paua, Digital Charging Solutions, Plugsurfing, Monta">
+        <ul class="track"><li><b>Zalando</b></li><li><b>Paua</b></li><li><b>Digital Charging Solutions</b></li><li><b>Plugsurfing</b></li><li><b>Monta</b></li><li aria-hidden="true"><b>Zalando</b></li><li aria-hidden="true"><b>Paua</b></li><li aria-hidden="true"><b>Digital Charging Solutions</b></li><li aria-hidden="true"><b>Plugsurfing</b></li><li aria-hidden="true"><b>Monta</b></li></ul>
       </div>
     </div>
 

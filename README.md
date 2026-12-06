@@ -8,7 +8,6 @@ Live site: https://ramanuja-sreaus.github.io/CV/
 
 - `index.html`: the whole site (HTML, CSS and a little JavaScript in one file)
 - `cover.jpg`, `ramanuja.jpg`: cover and profile photos
-- `logo-*.png`: company logos for the "Experience at" band
 - `og-image.jpg`: link-preview image for LinkedIn, WhatsApp and similar
 - `favicon.ico`, `icon-512.png`, `apple-touch-icon.png`: site icons
 
