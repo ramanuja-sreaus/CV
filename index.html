@@ -219,7 +219,6 @@
   .cert-head .mono:last-child{color:var(--faint)}
   .ach-panel{margin-top:24px}
   .ach-panel .ach-list{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
-  .ach-panel .ach-list li:nth-last-child(2){border:0}
   .creds{display:grid;grid-template-columns:1.2fr 1fr;gap:24px}
   .panel{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:36px}
   .panel>.mono{color:var(--accent)}
@@ -251,7 +250,7 @@
     .web{grid-template-columns:1fr 1fr 1fr}.web>.mono{grid-column:1/-1;padding:0}
     .earlier-list li{grid-template-columns:1fr}.earlier-list .mono{grid-row:auto}
     .creds{grid-template-columns:1fr}
-    .cert-grid{grid-template-columns:1fr 1fr}.ach-panel .ach-list{grid-template-columns:1fr}.ach-panel .ach-list li:nth-last-child(2){border-bottom:1px solid var(--line)}
+    .cert-grid{grid-template-columns:1fr 1fr}.ach-panel .ach-list{grid-template-columns:1fr}
   }
   @media (max-width:720px){
     .wrap{padding:0 20px}
@@ -634,7 +633,6 @@
       <div class="panel ach-panel reveal">
           <span class="mono">Other achievements</span>
           <ul class="ach-list">
-            <li>Won a <b>€23K dispute</b> by using the OCPI documentation to show the counterparty had not implemented the standard correctly.</li>
             <li>Identified <b>two root causes</b> of unsuccessful CDR deliveries, enabling targeted process improvements.</li>
             <li>Introduced <b>CDR quality scoring</b> for two top-tier CPOs.</li>
             <li>Integrated <b>four business EV fleets</b> into the company's platform.</li>
